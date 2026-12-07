@@ -1,0 +1,172 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+        #root { position: absolute; inset: 0; background: var(--paper); overflow: hidden; }
+        #root .g { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+        #root .row { position:absolute; left:0; width:1080px; display:flex; justify-content:center; align-items:center; }
+        #root .word { font-family:"Fraunces",serif; font-weight:700; font-size:136px; line-height:1.05; color:var(--forest); letter-spacing:-0.01em; }
+        #root .lt { position:relative; display:inline-block; }
+        #root .lt i { font-style:normal; display:block; }
+        #root .lt i.n { position:absolute; left:0; top:0; opacity:0; }
+        #root .ex { display:inline-block; overflow:hidden; max-width:100px; }
+        #root .ex i { font-style:normal; }
+        #root .lf { display:inline-block; overflow:visible; width:40px; height:60px; position:relative; }
+        #root .lf svg { position:absolute; left:0; top:60px; }
+        #root .cap { height:84px; font-size:44px; position:relative; }
+        #root .res { height:80px; font-size:42px; position:relative; }
+        #root .big { font-family:"Fraunces",serif; font-weight:700; color:var(--forest); line-height:1.02; letter-spacing:-0.01em; }
+        #root .lcol { position:absolute; left:70px; width:410px; }
+        #root .body { font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:50px; line-height:1.18; color:var(--forest); }
+        #root .card2 { position:absolute; left:70px; width:410px; box-sizing:border-box; padding:22px 26px; border-radius:22px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:46px; line-height:1.18; background:var(--paper2); border:4px solid var(--terra); color:var(--forest); box-shadow:0 20px 36px -20px rgba(0,0,0,.45); }
+        #root .card2.ok { border-color:var(--ok); }
+        #s07-pw { position:absolute; left:482px; top:292px; width:600px; height:1298px; perspective:1800px; transform-origin:0 0; }
+        #s07-ph { left:0; top:0; }
+        #s07-vA, #s07-vB { transform-origin:50% 80%; }
+        #s07-flash { position:absolute; inset:0; background:var(--paper2); opacity:0; z-index:5; }
+        #s07-sage { position:absolute; left:380px; top:380px; width:900px; height:900px; border-radius:50%; background:var(--sage); }
+      </style>
+      <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+
+        <!-- ATO 1: normalizador -->
+        <div id="s07-a1" class="g">
+          <div id="s07-k1" class="center kicker" style="top:250px;font-size:40px">Disfarces comuns</div>
+
+          <!-- linha 1 -->
+          <div id="s07-R1" class="g">
+            <div id="s07-c1" class="row" style="top:340px"><div class="pill forest cap">número no lugar de letra</div></div>
+            <div class="row word" style="top:450px" id="s07-w1">
+              <span class="lt" id="s07-w1a"><i class="o">S</i><i class="n">s</i></span><span class="lt" id="s07-w1b"><i class="o">P</i><i class="n">p</i></span><span class="lt" id="s07-w1c"><i class="o" id="s07-w1co">4</i><i class="n" style="color:#A8461F">a</i></span><span class="lt" id="s07-w1d"><i class="o">M</i><i class="n">m</i></span>
+            </div>
+            <div id="s07-r1" class="row" style="top:640px"><div class="pill paper res"><span class="dot"></span>vira “spam”: bate na regra</div></div>
+          </div>
+          <!-- linha 2 -->
+          <div id="s07-R2" class="g">
+            <div id="s07-c2" class="row" style="top:770px"><div class="pill forest cap">letra esticada</div></div>
+            <div class="row word" style="top:880px" id="s07-w2">
+              <span class="lt"><i class="o">c</i></span><span class="lt"><i class="o">h</i></span><span class="lt"><i class="o">a</i></span><span class="ex" id="s07-x1"><i>a</i></span><span class="ex" id="s07-x2"><i>a</i></span><span class="lt"><i class="o">t</i></span><span class="lt"><i class="o">a</i></span>
+            </div>
+            <div id="s07-r2" class="row" style="top:1070px"><div class="pill paper res"><span class="dot"></span>3 iguais viram 1: “chata”</div></div>
+          </div>
+          <!-- linha 3 -->
+          <div id="s07-R3" class="g">
+            <div id="s07-c3" class="row" style="top:1200px"><div class="pill forest cap">ponto no meio da palavra</div></div>
+            <div class="row word" style="top:1310px" id="s07-w3">
+              <span class="lt"><i class="o">c</i></span><span class="lf" id="s07-p1"><svg width="34" height="34" viewBox="0 0 40 40"><path d="M4 36 C4 14 16 4 36 4 C36 24 24 36 4 36z" fill="#9A7B2F"/></svg></span><span class="lt"><i class="o">h</i></span><span class="lf" id="s07-p2"><svg width="34" height="34" viewBox="0 0 40 40"><path d="M4 36 C4 14 16 4 36 4 C36 24 24 36 4 36z" fill="#D2B568"/></svg></span><span class="lt"><i class="o">a</i></span><span class="lf" id="s07-p3"><svg width="34" height="34" viewBox="0 0 40 40"><path d="M4 36 C4 14 16 4 36 4 C36 24 24 36 4 36z" fill="#9A7B2F"/></svg></span><span class="lt"><i class="o">t</i></span><span class="lf" id="s07-p4"><svg width="34" height="34" viewBox="0 0 40 40"><path d="M4 36 C4 14 16 4 36 4 C36 24 24 36 4 36z" fill="#D2B568"/></svg></span><span class="lt"><i class="o">a</i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ATO 2: o teste real -->
+        <div id="s07-a2" class="g">
+          <div id="s07-sage"></div>
+          <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round">
+            <path id="s07-vn" d="M-20 1480 C 90 1420, 80 1290, 170 1230 S 290 1130, 270 1030" opacity=".7"/>
+            <path id="s07-vl" d="M170 1230 c-44 -6 -66 -36 -62 -72 c42 6 66 34 62 72z" fill="#D2B568" stroke="none" opacity=".8"/>
+          </svg>
+
+          <div id="s07-pw">
+            <div id="s07-ph" class="phone">
+              <div class="screen">
+                <video id="s07-vA" class="clip" src="assets/clips/k04.mp4" data-start="6.9" data-duration="6.3" data-media-start="0.7" muted playsinline></video>
+                <video id="s07-vB" class="clip" src="assets/clips/k04.mp4" data-start="13.2" data-duration="2.775" data-media-start="12.8" muted playsinline></video>
+                <div id="s07-flash"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="s07-L0" class="g">
+            <div class="lcol kicker" style="top:400px;font-size:40px;letter-spacing:.1em">Testar frase</div>
+            <div class="lcol body" style="top:470px">Antes de ligar ao vivo, digite uma frase e veja qual regra pegaria.</div>
+          </div>
+
+          <div id="s07-L1" class="g">
+            <div id="s07-l1w" class="lcol big" style="top:400px;font-size:120px;display:flex"><span id="s07-q1" style="display:inline-block">S</span><span id="s07-q2" style="display:inline-block">P</span><span id="s07-q3" style="display:inline-block;color:#A8461F">4</span><span id="s07-q4" style="display:inline-block">M</span></div>
+            <div id="s07-l1r" class="card2" style="top:600px"><span style="color:var(--terra)">O robô baniria:</span> bateu na regra “spam”.</div>
+            <div id="s07-l1s" class="row" style="left:70px;width:410px;top:900px;justify-content:flex-start"><div id="s07-l1sw" style="position:relative"><div class="stamp ban" style="position:relative;font-size:96px">Banir</div></div></div>
+          </div>
+
+          <div id="s07-L2" class="g">
+            <div id="s07-l2w" class="lcol big" style="top:400px;font-size:116px">chatas</div>
+            <div id="s07-l2t" class="label-tag" style="left:70px;top:560px;width:410px;box-sizing:border-box;white-space:normal;line-height:1.15">sem curinga: palavra inteira, chata ≠ chatas</div>
+            <div id="s07-l2c" class="lcol big" style="top:760px;font-size:116px;color:var(--terra)">chat*</div>
+            <svg id="s07-star" class="abs" style="left:70px;top:900px" width="150" height="150" viewBox="-75 -75 150 150" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round">
+              <g id="s07-stg">
+              <path d="M0 -14 V-60"/><path d="M0 14 V60"/><path d="M-14 0 H-60"/><path d="M14 0 H60"/>
+              <path d="M10 -10 L42 -42"/><path d="M-10 -10 L-42 -42"/><path d="M10 10 L42 42"/><path d="M-10 10 L-42 42"/>
+              <circle cx="0" cy="-64" r="6" fill="#D2B568"/><circle cx="0" cy="64" r="6" fill="#D2B568"/><circle cx="-64" cy="0" r="6" fill="#D2B568"/><circle cx="64" cy="0" r="6" fill="#D2B568"/>
+              <circle cx="0" cy="0" r="9" fill="#A8461F" stroke="none"/>
+              </g>
+            </svg>
+            <div id="s07-l2r" class="card2 ok" style="top:1090px"><span style="color:var(--ok)">Nenhuma regra</span> ativa pegaria essa frase.</div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        const SW = (t, a, b) => {
+          tl.to(a, { opacity: 0, y: -50, duration: 0.5, ease: "power2.in" }, t);
+          tl.fromTo(b, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.4)" }, t + 0.18);
+        };
+        tl.set(["#s07-L0", "#s07-L1", "#s07-L2"], { opacity: 0 }, 0);
+
+        /* ---------- ATO 1 ---------- */
+        HF.rise(tl, "#s07-k1", 0.3, { y: 30, d: 0.8 });
+        // linha 1: número no lugar de letra (2.5)
+        tl.fromTo("#s07-R1 .lt", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out", stagger: 0.1 }, 1.0);
+        HF.pop(tl, "#s07-c1", 2.2, { d: 0.6, y: 20 });
+        tl.to("#s07-w1co", { color: "#A8461F", duration: 0.4 }, 2.8);
+        SW(3.1, "#s07-w1co", "#s07-w1c .n");
+        SW(3.5, "#s07-w1a .o", "#s07-w1a .n"); SW(3.62, "#s07-w1b .o", "#s07-w1b .n"); SW(3.74, "#s07-w1d .o", "#s07-w1d .n");
+        HF.pop(tl, "#s07-r1", 4.2, { d: 0.6, y: 20 });
+        // linha 2: letra esticada (4.0)
+        tl.fromTo("#s07-R2 .lt, #s07-R2 .ex", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out", stagger: 0.07 }, 3.7);
+        HF.pop(tl, "#s07-c2", 3.9, { d: 0.6, y: 20 });
+        tl.to(["#s07-x1 i", "#s07-x2 i"], { color: "#A8461F", duration: 0.3 }, 4.5);
+        tl.to(["#s07-x1", "#s07-x2"], { maxWidth: 0, opacity: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.12 }, 4.85);
+        HF.pop(tl, "#s07-r2", 5.4, { d: 0.6, y: 20 });
+        // linha 3: ponto no meio (5.07)
+        tl.fromTo("#s07-R3 .lt, #s07-R3 .lf", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out", stagger: 0.06 }, 4.9);
+        HF.pop(tl, "#s07-c3", 5.0, { d: 0.6, y: 20 });
+        tl.to(["#s07-p1", "#s07-p2", "#s07-p3", "#s07-p4"], { y: 300, rotation: 70, opacity: 0, duration: 0.9, ease: "power1.in", stagger: 0.1 }, 5.75);
+        tl.to(["#s07-p1", "#s07-p2", "#s07-p3", "#s07-p4"], { maxWidth: 0, width: 0, duration: 0.5, ease: "power2.inOut", stagger: 0.1 }, 6.0);
+        tl.to("#s07-a1", { opacity: 0, y: -30, duration: 0.5, ease: "power2.in" }, 6.85);
+
+        /* ---------- ATO 2 ---------- */
+        tl.fromTo("#s07-sage", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 1.2, ease: "power3.out" }, 6.7);
+        HF.draw(tl, "#s07-vn", 7.2, 1.6); tl.fromTo("#s07-vl", { opacity: 0, scale: 0.4, transformOrigin: "100% 100%" }, { opacity: 0.8, scale: 1, duration: 0.7, ease: "back.out(1.4)" }, 8.6);
+        tl.fromTo("#s07-pw", { opacity: 0, y: 140, scale: 0.78 }, { opacity: 1, y: 0, scale: 0.82, duration: 1.2, ease: "power3.out" }, 6.8);
+        tl.fromTo("#s07-ph", { rotationY: -28, rotationX: 5 }, { rotationY: -10, rotationX: 3, duration: 1.5, ease: "power3.out" }, 6.8);
+        tl.to("#s07-ph", { rotationY: -5, duration: 8, ease: "sine.inOut" }, 8.3);
+        tl.fromTo("#s07-vA", { scale: 1 }, { scale: 1.06, duration: 1.4, ease: "power2.inOut" }, 11.8);
+        tl.set("#s07-vB", { scale: 1.06 }, 0);
+        tl.fromTo("#s07-flash", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power1.in" }, 13.0);
+        tl.to("#s07-flash", { opacity: 0, duration: 0.35, ease: "power1.out" }, 13.2);
+
+        // L0 (frase de teste, 9.2)
+        HF.rise(tl, "#s07-L0", 7.7, { y: 40, d: 0.9 });
+        tl.to("#s07-L0", { opacity: 0, duration: 0.4 }, 10.3);
+        // L1 SP4M (11.3) -> spam (12.5)
+        tl.fromTo("#s07-L1", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 10.7);
+        tl.fromTo(["#s07-q1", "#s07-q2", "#s07-q3", "#s07-q4"], { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.4)", stagger: 0.18 }, 10.9);
+        tl.fromTo("#s07-l1r", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 12.1);
+        tl.fromTo("#s07-l1sw", { opacity: 0, scale: 1.7, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 12.5);
+        tl.to("#s07-L1", { opacity: 0, duration: 0.3 }, 13.05);
+        // L2 chatas (13.3) -> curinga (14.3) -> passa (15.0)
+        tl.set("#s07-L2", { opacity: 1 }, 13.1);
+        tl.fromTo("#s07-l2w", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 13.2);
+        tl.fromTo("#s07-l2t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 13.85);
+        tl.fromTo("#s07-l2c", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 14.2);
+        HF.draw(tl, "#s07-stg", 14.2, 1.0);
+        tl.fromTo("#s07-star", { opacity: 0, rotation: -40, transformOrigin: "50% 50%" }, { opacity: 1, rotation: 0, duration: 1.0, ease: "power3.out" }, 14.2);
+        tl.fromTo("#s07-l2r", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 14.9);
+        window.__timelines["s07"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

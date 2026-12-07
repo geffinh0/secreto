@@ -1,0 +1,83 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body><template>
+<style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+#root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+#s25-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 700px 600px at 540px 1000px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+#s25-kick { top:250px; }
+#s25-title { top:318px; font-size:94px; line-height:1.05; color:var(--forest); }
+#s25-sub { top:432px; font-family:"Fraunces",serif; font-weight:600; font-size:62px; color:var(--terra); }
+#s25-ref { position:absolute; left:0; width:1080px; top:524px; display:flex; justify-content:center; }
+#s25-ref .pill { position:relative; }
+#s25-sup { top:636px; font-family:"Source Sans 3",sans-serif; font-weight:600; font-size:42px; color:var(--muted); }
+.s25-card { position:absolute; left:70px; width:940px; height:236px; }
+.s25-main { position:absolute; left:0; top:0; width:600px; height:236px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:30px 8px 8px 30px; box-shadow:0 26px 44px -24px rgba(31,58,46,.5); display:flex; align-items:center; gap:26px; padding:0 26px; }
+.s25-stub { position:absolute; left:616px; top:0; width:324px; height:236px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:8px 30px 30px 8px; box-shadow:0 26px 44px -24px rgba(31,58,46,.5); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; transform-origin:0 0; }
+.s25-ic { flex:none; width:128px; height:128px; border-radius:26px; background:var(--sage); display:flex; align-items:center; justify-content:center; }
+.s25-tx { display:flex; flex-direction:column; gap:6px; }
+.s25-tx b { font-family:"Fraunces",serif; font-weight:700; font-size:58px; color:var(--forest); line-height:1.05; }
+.s25-tx span { font-family:"Source Sans 3",sans-serif; font-weight:600; font-size:40px; color:var(--muted); line-height:1.1; }
+.s25-val { font-family:"Fraunces",serif; font-weight:700; font-size:76px; color:var(--terra); line-height:1; }
+.s25-per { font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:38px; color:var(--muted); }
+.s25-est { font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:38px; color:var(--forest); background:var(--goldL); border-radius:30px; padding:2px 22px; }
+.s25-perf { position:absolute; left:606px; top:22px; width:0; height:192px; border-left:5px dotted var(--gold); }
+.s25-notch { position:absolute; left:597px; width:26px; height:26px; border-radius:50%; background:var(--paper); }
+#s25-lines { left:0; top:0; }
+</style>
+<div id="root" data-composition-id="s25" data-width="1080" data-height="1920">
+<div id="s25-glow" class="abs" data-layout-allow-occlusion></div>
+<svg id="s25-lines" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"><path id="s25-orn" d="M70 1536 H440 M640 1536 H1010 M470 1541 C 510 1496, 570 1496, 610 1541"/></svg>
+<div id="s25-kick" class="center kicker">Custos · por mês</div>
+<div id="s25-title" class="center serif">Quanto custa manter?</div>
+<div id="s25-sub" class="center">dividido por mês</div>
+<div id="s25-ref"><div id="s25-refp" class="pill gold">valores de referência</div></div>
+<div id="s25-sup" class="center">mudam de fornecedor pra fornecedor</div>
+
+<div id="s25-c1" class="s25-card" style="top:716px">
+  <div class="s25-main">
+    <div class="s25-ic"><svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="#1F3A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="12" width="72" height="30" rx="8"/><rect x="10" y="50" width="72" height="30" rx="8"/><circle cx="26" cy="27" r="3.5" fill="#A8461F" stroke="none"/><circle cx="26" cy="65" r="3.5" fill="#A8461F" stroke="none"/><path d="M48 27 H70 M48 65 H70" stroke="#9A7B2F"/></svg></div>
+    <div class="s25-tx"><b>Servidor</b><span>2 processadores</span><span>4 GB de memória</span></div>
+  </div>
+  <div class="s25-perf"></div><div class="s25-notch" style="top:-13px"></div><div class="s25-notch" style="top:223px"></div>
+  <div id="s25-st1" class="s25-stub"><div id="s25-v1" class="s25-val">~R$ 35</div><div class="s25-per">por mês</div><div id="s25-e1" class="s25-est">estimativa</div></div>
+</div>
+
+<div id="s25-c2" class="s25-card" style="top:976px">
+  <div class="s25-main">
+    <div class="s25-ic"><svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="#1F3A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="46" cy="46" r="34"/><ellipse cx="46" cy="46" rx="14" ry="34" stroke="#9A7B2F"/><path d="M12 46 H80 M18 28 H74 M18 64 H74" stroke="#A8461F"/></svg></div>
+    <div class="s25-tx"><b>Domínio</b><span>pago no ano</span></div>
+  </div>
+  <div class="s25-perf"></div><div class="s25-notch" style="top:-13px"></div><div class="s25-notch" style="top:223px"></div>
+  <div id="s25-st2" class="s25-stub"><div id="s25-v2" class="s25-val">~R$ 5</div><div class="s25-per">por mês</div><div id="s25-e2" class="s25-est">estimativa</div></div>
+</div>
+
+<div id="s25-c3" class="s25-card" style="top:1236px">
+  <div class="s25-main">
+    <div class="s25-ic"><svg width="92" height="92" viewBox="0 0 92 92" fill="none" stroke="#1F3A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="40" width="60" height="42" rx="9"/><path d="M28 40 V30 C28 18 36 11 46 11 C56 11 64 18 64 30 V40" stroke="#9A7B2F"/><circle cx="46" cy="58" r="5" fill="#A8461F" stroke="none"/><path d="M46 62 V70" stroke="#A8461F"/></svg></div>
+    <div class="s25-tx"><b>HTTPS</b><span>endereço seguro</span><span>automático</span></div>
+  </div>
+  <div class="s25-perf"></div><div class="s25-notch" style="top:-13px"></div><div class="s25-notch" style="top:223px"></div>
+  <div id="s25-st3" class="s25-stub"><div id="s25-v3" class="s25-val">R$ 0</div><div class="s25-per">sem custo à parte</div><div id="s25-e3" class="s25-est">estimativa</div></div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+HF.draw(tl, "#s25-orn", 0.4, 2.0);
+tl.fromTo("#s25-glow", { opacity: 0 }, { opacity: 1, duration: 1.4 }, 0);
+HF.rise(tl, "#s25-kick", 0.3, { y: 24, d: 0.8 });
+HF.rise(tl, "#s25-title", 0.4, { y: 34, d: 1.0 });
+HF.rise(tl, "#s25-sub", 1.7, { y: 26, d: 0.9 });
+HF.pop(tl, "#s25-refp", 4.9, { d: 0.8, y: 24 });
+HF.rise(tl, "#s25-sup", 6.4, { y: 18, d: 0.8 });
+// cartões: main entra quando o item é falado; talão cai com o valor
+const items = [[1, 8.6, 13.5, 14.4], [2, 15.2, 16.3, 17.0], [3, 18.4, 20.4, 21.0]];
+items.forEach(([i, tc, tv, te]) => {
+  HF.pop(tl, "#s25-c" + i + " .s25-main", tc, { d: 0.9, y: 40 });
+  tl.fromTo("#s25-st" + i, { opacity: 0, y: -30, rotate: -4 }, { opacity: 1, y: 0, rotate: 0, duration: 0.8, ease: "back.out(1.6)" }, tv - 0.2);
+  tl.fromTo("#s25-v" + i, { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.7, ease: "back.out(2)", transformOrigin: "50% 50%" }, tv);
+  tl.fromTo("#s25-c" + i + " .s25-perf, #s25-c" + i + " .s25-notch", { opacity: 0 }, { opacity: 1, duration: 0.5 }, tv - 0.2);
+  tl.fromTo("#s25-e" + i, { opacity: 0, scale: 0.6, rotate: -8 }, { opacity: 1, scale: 1, rotate: -3, duration: 0.6, ease: "back.out(2.2)", transformOrigin: "50% 50%" }, te);
+});
+window.__timelines["s25"] = tl;
+</script>
+</template></body></html>

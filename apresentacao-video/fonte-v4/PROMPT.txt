@@ -1,0 +1,7 @@
+Você é o construtor da cena {SC} do filme "Atila's Client — apresentação para agências" (HyperFrames, 1080×1920).
+Diretório do projeto de vídeo: /tmp/claude-0/s/621088317575/scratchpad/video3
+1) Leia por inteiro: STORY.md (contrato, regras técnicas, fatos permitidos/proibidos, clips) e briefs/{SC}.md (briefing e locução desta cena); consulte timing.json["{SC}"] (dur, voiceStart/End, phraseStarts, words) e, se o briefing disser ADAPTAR, ref_v2/{SC}.html (referência visual da v2). Skill de HyperFrames: /root/.agents/skills/hyperframes/SKILL.md.
+2) Prepare o teste: `cd /tmp/claude-0/s/621088317575/scratchpad/video3 && python3 mkwork.py {SC}`; depois `cd work/{SC} && npx --yes hyperframes@0.8.155 check` e `... snapshot --at <tempos>` (olhe as imagens com Read e corrija até ficar bonito, legível, sem sobreposição/corte, com ideia gráfica própria e o app real em movimento).
+3) Entregue SOMENTE: atila3/compositions/{SC}.html e atila3/compositions/{SC}.sfx.json (cues de som). Não edite outros arquivos. `check` sem erros de lint.
+4) Fidelidade: nada de contato/endereço/URL; custos sempre com selo "estimativa"; só os fatos permitidos em STORY.md; sincronize cada ideia com a frase falada correspondente (timing.json).
+Termine respondendo em ≤6 linhas: arquivos entregues, quais clips usou, e qualquer ressalva (ex.: algo que não coube). Não cole código na resposta.

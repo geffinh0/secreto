@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s18-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 600px 700px at 300px 1100px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s18-kick { top:250px; font-size:38px; }
+        #s18-num { top:300px; font-family:"Fraunces",serif; font-weight:700; font-size:170px; line-height:1; color:var(--forest); letter-spacing:.04em; }
+        #s18-title { top:490px; font-family:"Fraunces",serif; font-weight:700; font-size:104px; line-height:1.05; color:var(--forest); }
+        #s18-orn { left:0; top:0; }
+        #s18-pw { position:absolute; left:90px; top:700px; width:600px; height:1298px; transform-origin:0 0; perspective:1800px; }
+        #s18-phone { left:0; top:0; transform-origin:50% 50%; }
+        #s18-vid { position:absolute; left:0; top:0; width:568px; height:1266px; }
+        #s18-tag { left:620px; top:880px; font-size:56px; padding:14px 34px; border-radius:18px; }
+        .s18-acc { position:absolute; left:600px; width:410px; box-sizing:border-box; border:3px solid var(--rule); border-radius:28px; padding:22px 28px; box-shadow:0 26px 44px -22px rgba(31,58,46,.5); font-family:"Source Sans 3",sans-serif; font-weight:700; color:var(--forest); }
+        .s18-acc small { display:block; font-size:38px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+        .s18-acc b { display:block; font-family:"Fraunces",serif; font-size:52px; line-height:1.08; margin-top:6px; }
+        #s18-a1 { top:1060px; background:var(--paper2); }
+        #s18-a2 { top:1350px; background:var(--forest); border-color:var(--forest2); color:var(--paper2); }
+        #s18-a2 small { color:var(--goldL); }
+        #s18-sep { position:absolute; left:600px; top:1250px; width:410px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:40px; color:var(--terra); }
+      </style>
+      <div id="root" data-composition-id="s18" data-width="1080" data-height="1920">
+        <div id="s18-glow" class="abs" data-layout-allow-occlusion></div>
+        <svg id="s18-orn" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round">
+          <path id="s18-o1" d="M90 400 H340 M340 400 C 360 370, 390 370, 400 400 C 390 430, 360 430, 340 400" stroke="#9A7B2F"/>
+          <path id="s18-o2" d="M990 400 H740 M740 400 C 720 370, 690 370, 680 400 C 690 430, 720 430, 740 400" stroke="#9A7B2F"/>
+          <path id="s18-o3" d="M240 640 H840 M500 646 C 520 620, 560 620, 580 646"/>
+          <path id="s18-lead" d="M610 910 H540" stroke="#9A7B2F"/>
+          <circle id="s18-dot" cx="530" cy="910" r="11" fill="#A8461F" stroke="#FBF6EA" stroke-width="3"/>
+        </svg>
+        <div id="s18-kick" class="center kicker">Parte</div>
+        <div id="s18-num" class="center">III</div>
+        <div id="s18-title" class="center">Painel da agência</div>
+        <div id="s18-pw">
+          <div id="s18-phone" class="phone">
+            <div class="screen">
+              <div id="s18-vid"><video id="s18-v" class="clip" src="assets/clips/a01.mp4" data-start="0" data-duration="7.685" data-media-start="0" muted playsinline></video></div>
+            </div>
+          </div>
+        </div>
+        <div id="s18-tag" class="label-tag">conta própria</div>
+        <div id="s18-a1" class="s18-acc"><small>Conta de</small><b>streamer</b></div>
+        <div id="s18-sep">separada</div>
+        <div id="s18-a2" class="s18-acc"><small>Conta de</small><b>administrador</b></div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#s18-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+        HF.rise(tl, "#s18-kick", 0.3, { y: 24, d: 0.8 });
+        tl.fromTo("#s18-num", { opacity: 0, scale: 0.8, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 1.0, ease: "back.out(1.2)", transformOrigin: "50% 50%" }, 0.5);
+        HF.draw(tl, "#s18-o1", 0.7, 1.2);
+        HF.draw(tl, "#s18-o2", 0.7, 1.2);
+        HF.rise(tl, "#s18-title", 2.1, { y: 40, d: 0.9 });
+        HF.draw(tl, "#s18-o3", 2.4, 1.0);
+        tl.fromTo("#s18-pw", { opacity: 0, y: 260, scale: 0.62 }, { opacity: 1, y: 0, scale: 0.66, duration: 1.4, ease: "power3.out" }, 0.9);
+        tl.fromTo("#s18-phone", { rotateY: 12 }, { rotateY: 6, duration: 1.6, ease: "power3.out" }, 0.9);
+        tl.to("#s18-pw", { scale: 0.69, duration: 6, ease: "sine.inOut" }, 2.4);
+        HF.pop(tl, "#s18-tag", 4.3, { d: 0.7, y: 24 });
+        HF.draw(tl, "#s18-lead", 4.5, 0.6);
+        tl.fromTo("#s18-dot", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.4, ease: "back.out(2)", transformOrigin: "50% 50%" }, 4.95);
+        HF.pop(tl, "#s18-a1", 5.4, { d: 0.7, y: 30 });
+        HF.rise(tl, "#s18-sep", 5.9, { y: 14, d: 0.5 });
+        HF.pop(tl, "#s18-a2", 6.2, { d: 0.7, y: 30 });
+        window.__timelines["s18"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

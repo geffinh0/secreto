@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s14-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 560px 760px at 300px 900px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s14-kick { top:250px; font-size:40px; }
+        #s14-pw { position:absolute; left:40px; top:360px; width:600px; height:1298px; transform-origin:0 0; perspective:1800px; }
+        #s14-phone { left:0; top:0; transform-origin:50% 50%; }
+        .s14-vw { position:absolute; left:0; top:0; width:568px; height:1266px; }
+        .s14-opt { position:absolute; left:570px; width:440px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:28px; padding:20px 24px; box-shadow:0 26px 44px -22px rgba(31,58,46,.5); display:flex; align-items:center; justify-content:space-between; gap:18px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:40px; color:var(--forest); line-height:1.15; }
+        #s14-o1 { top:420px; } #s14-o2 { top:420px; height:150px; }
+        .s14-sw { flex:none; width:104px; height:60px; }
+        #s14-rank { position:absolute; left:570px; top:590px; width:440px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:28px; padding:22px 24px 24px; box-shadow:0 30px 50px -24px rgba(31,58,46,.55); }
+        #s14-rank h4 { margin:0; font-family:"Fraunces",serif; font-weight:700; font-size:44px; color:var(--forest); line-height:1.05; }
+        #s14-rank .ex { font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:38px; color:var(--muted); margin:6px 0 10px; }
+        .s14-r { margin-top:12px; } 
+        .s14-r .t { display:flex; justify-content:space-between; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:40px; color:var(--forest); }
+        .s14-r .t b { font-family:"Fraunces",serif; color:var(--gold); }
+        .s14-r .bar { height:16px; border-radius:8px; background:var(--goldL); transform-origin:0 50%; margin-top:4px; }
+        #s14-copy { margin-top:22px; height:92px; border-radius:46px; background:var(--terra); color:var(--paper2); display:flex; align-items:center; justify-content:center; gap:14px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; }
+        #s14-ok { display:none; }
+        #s14-dm { position:absolute; left:570px; top:0; width:440px; height:1920px; }
+        #s14-fox { position:absolute; left:660px; top:880px; width:280px; border-radius:50%; }
+        #s14-foxn { left:570px; width:440px; top:1185px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; color:var(--forest); position:absolute; }
+        #s14-coin { position:absolute; left:570px; top:1260px; width:440px; box-sizing:border-box; display:flex; align-items:center; gap:18px; background:var(--paper2); border:3px solid var(--rule); border-radius:28px; padding:16px 22px; box-shadow:0 26px 44px -22px rgba(31,58,46,.5); font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:42px; color:var(--forest); line-height:1.1; }
+        #s14-lines { left:0; top:0; }
+      </style>
+      <div id="root" data-composition-id="s14" data-width="1080" data-height="1920">
+        <div id="s14-glow" class="abs" data-layout-allow-occlusion></div>
+        <div id="s14-kick" class="center kicker">Ranking de diamantes</div>
+        <svg id="s14-lines" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round">
+          <path id="s14-orn" d="M70 1560 H420 M660 1560 H1010 M470 1565 C 510 1520, 570 1520, 610 1565" stroke="#9A7B2F" />
+          <path id="s14-arrow" d="M790 760 C 790 800, 790 840, 790 868 M770 848 L790 872 L810 848" stroke="#A8461F" />
+        </svg>
+        <div id="s14-pw">
+          <div id="s14-phone" class="phone">
+            <div class="screen">
+              <div class="s14-vw" id="s14-wa"><video id="s14-va" class="clip" src="assets/clips/k14.mp4" data-start="0" data-duration="8.2" data-media-start="15.2" muted playsinline></video></div>
+              <div class="s14-vw" id="s14-wb"><video id="s14-vb" class="clip" src="assets/clips/k14.mp4" data-start="7.6" data-duration="5.7" data-media-start="1.0" muted playsinline></video></div>
+            </div>
+          </div>
+        </div>
+        <div id="s14-o1" class="s14-opt"><span>Guardar o ranking</span>
+          <svg class="s14-sw" viewBox="0 0 104 60"><rect id="s14-swbg1" x="2" y="2" width="100" height="56" rx="28" fill="#CFC3A8"/><circle id="s14-kn1" cx="30" cy="30" r="22" fill="#FBF6EA"/></svg></div>
+        <div id="s14-rank">
+          <h4>Live pública de ontem</h4>
+          <div class="ex">exemplo · quem mandou diamantes</div>
+          <div class="s14-r" id="s14-r1"><div class="t"><span>Marina Souza</span><b>640</b></div><div class="bar" style="width:100%"></div></div>
+          <div class="s14-r" id="s14-r2"><div class="t"><span>Lucas Prado</span><b>410</b></div><div class="bar" style="width:64%"></div></div>
+          <div class="s14-r" id="s14-r3"><div class="t"><span>Ana Beatriz</span><b>260</b></div><div class="bar" style="width:41%"></div></div>
+          <div class="s14-r" id="s14-r4"><div class="t"><span>Bruno T.</span><b>120</b></div><div class="bar" style="width:19%"></div></div>
+          <div class="s14-r" id="s14-r5"><div class="t"><span>Anônimos</span><b>90</b></div><div class="bar" style="width:14%"></div></div>
+          <div id="s14-copy"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#FBF6EA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g id="s14-ic1"><rect x="14" y="14" width="22" height="24" rx="4"/><path d="M8 30 V10 a4 4 0 0 1 4 -4 H28"/></g><path id="s14-ic2" d="M9 23 L19 33 L36 12" opacity="0"/></svg><span id="s14-cptxt">Copiar</span></div>
+        </div>
+        <div id="s14-o2" class="s14-opt"><span>Enviar por mensagem privada</span>
+          <svg class="s14-sw" viewBox="0 0 104 60"><rect id="s14-swbg2" x="2" y="2" width="100" height="56" rx="28" fill="#CFC3A8"/><circle id="s14-kn2" cx="30" cy="30" r="22" fill="#FBF6EA"/></svg></div>
+        <svg id="s14-env" class="abs" style="left:700px;top:620px" width="180" height="140" viewBox="0 0 180 140" fill="#FBF6EA" stroke="#9A7B2F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <rect x="6" y="14" width="168" height="112" rx="14"/><path d="M10 22 L90 82 L170 22" fill="none"/><circle cx="90" cy="82" r="14" fill="#A8461F" stroke="#8F3A18"/>
+        </svg>
+        <img id="s14-fox" src="assets/fox_medallion_smile.webp" alt="" />
+        <div id="s14-foxn">para a streamer</div>
+        <div id="s14-coin">
+          <svg width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round"><circle cx="48" cy="48" r="34" fill="#D2B568" stroke="#9A7B2F" stroke-width="5"/><path d="M48 32 V64 M38 42 H58 M38 54 H58" stroke="#9A7B2F" stroke-width="4"/><path id="s14-slash" d="M14 82 L82 14" stroke="#A8461F" stroke-width="9"/></svg>
+          <span>sem gastar moedas</span>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        const on = (bg, kn, t) => { tl.to(bg, { attr: { fill: "#A8461F" }, duration: 0.3 }, t); tl.to(kn, { attr: { cx: 74 }, duration: 0.3, ease: "power2.out" }, t); };
+        HF.draw(tl, "#s14-orn", 0.3, 1.8);
+        tl.fromTo("#s14-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+        HF.rise(tl, "#s14-kick", 0.3, { y: 30, d: 0.9 });
+        tl.fromTo("#s14-pw", { opacity: 0, y: 90, scale: 0.78 }, { opacity: 1, y: 0, scale: 0.8, duration: 1.2, ease: "power3.out" }, 0.3);
+        tl.fromTo("#s14-phone", { rotateY: 14 }, { rotateY: 7, duration: 1.4, ease: "power3.out" }, 0.3);
+        tl.to("#s14-pw", { scale: 0.83, duration: 11, ease: "sine.inOut" }, 1.6);
+        tl.fromTo("#s14-wb", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.inOut" }, 7.6);
+        HF.pop(tl, "#s14-o1", 1.1, { d: 0.7, y: 30 });
+        on("#s14-swbg1", "#s14-kn1", 1.9);
+        HF.pop(tl, "#s14-rank", 2.7, { d: 0.8, y: 40 });
+        ["#s14-r1","#s14-r2","#s14-r3","#s14-r4","#s14-r5"].forEach((r, i) => {
+          HF.rise(tl, r, 4.2 + i * 0.35, { y: 20, d: 0.5 });
+          tl.fromTo(r + " .bar", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power3.out" }, 4.3 + i * 0.35);
+        });
+        tl.to("#s14-copy", { scale: 0.95, duration: 0.18, ease: "power2.in", transformOrigin: "50% 50%" }, 7.0);
+        tl.to("#s14-copy", { scale: 1, duration: 0.3, ease: "back.out(2)" }, 7.18);
+        tl.to("#s14-ic1", { opacity: 0, duration: 0.15 }, 7.1);
+        tl.to("#s14-ic2", { opacity: 1, duration: 0.2 }, 7.15);
+        tl.add(() => { document.getElementById("s14-cptxt").textContent = "Copiado"; }, 7.15);
+        tl.add(() => { document.getElementById("s14-cptxt").textContent = "Copiar"; }, 6.99);
+        tl.to(["#s14-o1", "#s14-rank"], { opacity: 0, y: -24, duration: 0.5, ease: "power2.in" }, 8.0);
+        HF.pop(tl, "#s14-o2", 8.5, { d: 0.7, y: 30 });
+        on("#s14-swbg2", "#s14-kn2", 9.3);
+        tl.fromTo("#s14-env", { opacity: 0, y: 30, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "back.out(1.3)", transformOrigin: "50% 50%" }, 9.6);
+        HF.draw(tl, "#s14-arrow", 10.3, 0.7);
+        HF.pop(tl, "#s14-fox", 10.4, { d: 0.8, y: 30 });
+        HF.rise(tl, "#s14-foxn", 10.9, { y: 20, d: 0.6 });
+        HF.pop(tl, "#s14-coin", 11.7, { d: 0.7, y: 30 });
+        HF.draw(tl, "#s14-slash", 12.1, 0.5, "power2.out");
+        window.__timelines["s14"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

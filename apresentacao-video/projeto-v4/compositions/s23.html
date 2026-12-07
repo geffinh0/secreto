@@ -1,0 +1,126 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body><template>
+<style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+#root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+#s23-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 600px 800px at 300px 900px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+#s23-kick { top:250px; font-size:40px; }
+#s23-p1 { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+#s23-pw { position:absolute; left:70px; top:330px; width:600px; height:1298px; transform-origin:0 0; perspective:1800px; }
+#s23-phone { left:0; top:0; transform-origin:50% 50%; }
+.s23-vw { position:absolute; left:0; top:0; width:568px; height:1266px; }
+.s23-ring { position:absolute; border:6px solid var(--terra); border-radius:22px; box-sizing:border-box; }
+.s23-nb { position:absolute; width:52px; height:52px; border-radius:26px; background:var(--terra); color:var(--paper2); font-family:"Fraunces",serif; font-weight:700; font-size:34px; display:flex; align-items:center; justify-content:center; border:3px solid var(--paper2); }
+.s23-tg { position:absolute; left:650px; width:360px; height:100px; box-sizing:border-box; display:flex; align-items:center; gap:20px; padding:0 22px; background:var(--paper2); border:3px solid var(--rule); border-radius:26px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:40px; color:var(--forest); box-shadow:0 22px 40px -22px rgba(31,58,46,.5); }
+.s23-n { flex:none; width:56px; height:56px; border-radius:28px; background:var(--terra); color:var(--paper2); font-family:"Fraunces",serif; font-size:36px; display:flex; align-items:center; justify-content:center; }
+#s23-ttl { position:absolute; left:650px; top:380px; width:360px; font-family:"Fraunces",serif; font-weight:700; font-size:58px; line-height:1.08; color:var(--forest); }
+#s23-sel { position:absolute; left:650px; top:1180px; height:92px; display:flex; align-items:center; gap:16px; padding:0 30px; border-radius:46px; background:var(--sage2); font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; color:var(--ok); }
+#s23-sel i { width:24px; height:24px; border-radius:12px; background:var(--ok); }
+#s23-lines { left:0; top:0; }
+#s23-p2 { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+.s23-card { position:absolute; left:70px; width:940px; height:440px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:36px; box-shadow:0 34px 56px -30px rgba(31,58,46,.5); }
+.s23-bad { position:absolute; inset:-3px; border:8px solid var(--terra); border-radius:38px; opacity:0; }
+.s23-nm { position:absolute; left:50px; top:40px; font-family:"Fraunces",serif; font-weight:700; font-size:80px; color:var(--forest); line-height:1; }
+.s23-pill { position:absolute; top:34px; width:380px; height:92px; }
+.s23-p { position:absolute; right:0; top:0; height:92px; border-radius:46px; display:flex; align-items:center; gap:16px; padding:0 34px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; white-space:nowrap; }
+.s23-pok { background:var(--sage2); color:var(--ok); } .s23-pbad { background:var(--terra); color:var(--paper2); opacity:0; }
+.s23-pd { width:24px; height:24px; border-radius:12px; background:currentColor; flex:none; }
+.s23-dot { position:absolute; top:190px; width:96px; height:96px; }
+.s23-dg,.s23-dx { position:absolute; inset:0; border-radius:50%; }
+.s23-dg { background:var(--forest2); box-shadow:inset 0 0 0 6px rgba(210,181,104,.7); }
+.s23-dx { background:#B9B4A2; opacity:0; box-shadow:inset 0 0 0 6px #8E8A78; }
+.s23-dx::after { content:""; position:absolute; left:24px; top:44px; width:48px; height:8px; border-radius:4px; background:#6C6A5C; }
+.s23-dg::after { content:""; position:absolute; left:30px; top:22px; width:22px; height:40px; border-right:8px solid var(--goldL); border-bottom:8px solid var(--goldL); transform:rotate(40deg); transform-origin:50% 50%; box-sizing:border-box; }
+.s23-st { position:absolute; left:50px; top:326px; width:840px; height:70px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:48px; }
+.s23-so,.s23-sbd { position:absolute; left:0; top:0; white-space:nowrap; } .s23-so { color:var(--ok); } .s23-sbd { color:var(--terra); opacity:0; }
+.s23-cap { position:absolute; left:90px; width:900px; top:1420px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:62px; line-height:1.1; color:var(--forest); opacity:0; }
+.s23-cap em { font-style:normal; color:var(--terra); }
+
+#s23-stamp { position:absolute; left:0; width:1080px; top:1415px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:40px; color:var(--muted); opacity:0; }
+#s23-rec { position:absolute; left:70px; top:450px; width:940px; height:440px; box-sizing:border-box; border:6px solid var(--ok); border-radius:36px; opacity:0; }
+</style>
+<div id="root" data-composition-id="s23" data-width="1080" data-height="1920">
+<div id="s23-glow" class="abs" data-layout-allow-occlusion></div>
+<div id="s23-kick" class="center kicker">Painel · Capacidade</div>
+<svg id="s23-lines" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"><path id="s23-orn" d="M70 1600 H420 M660 1600 H1010 M470 1605 C 510 1560, 570 1560, 610 1605"/></svg>
+<div id="s23-p1">
+<div id="s23-pw"><div id="s23-phone" class="phone"><div class="screen"><div class="s23-vw"><video id="s23-vA" class="clip" src="assets/clips/a05.mp4" data-start="0.3" data-duration="2.2" data-media-start="4.3" muted playsinline></video><video id="s23-vB1" class="clip" src="assets/clips/a05.mp4" data-start="2.5" data-duration="1.5" data-media-start="6.5" muted playsinline></video><video id="s23-vB2" class="clip" src="assets/clips/a05.mp4" data-start="4.0" data-duration="1.5" data-media-start="6.5" muted playsinline></video><video id="s23-vB3" class="clip" src="assets/clips/a05.mp4" data-start="5.5" data-duration="1.5" data-media-start="6.5" muted playsinline></video><video id="s23-vB4" class="clip" src="assets/clips/a05.mp4" data-start="7.0" data-duration="1.7" data-media-start="6.5" muted playsinline></video></div></div></div></div>
+<div id="s23-ring1" class="s23-ring" style="left:116px;top:642px;width:138px;height:85px"></div><div id="s23-nb1" class="s23-nb" style="left:94px;top:612px">1</div><div id="s23-ring2" class="s23-ring" style="left:237px;top:642px;width:156px;height:85px"></div><div id="s23-nb2" class="s23-nb" style="left:215px;top:612px">2</div><div id="s23-ring3" class="s23-ring" style="left:393px;top:642px;width:133px;height:85px"></div><div id="s23-nb3" class="s23-nb" style="left:371px;top:612px">3</div><div id="s23-ring4" class="s23-ring" style="left:105px;top:838px;width:462px;height:185px"></div><div id="s23-nb4" class="s23-nb" style="left:83px;top:808px">4</div>
+<div id="s23-ttl">o que o bloco mostra</div>
+<div id="s23-tg1" class="s23-tg" style="top:600px"><span class="s23-n">1</span><span>quantos IPs</span></div><div id="s23-tg2" class="s23-tg" style="top:740px"><span class="s23-n">2</span><span>vagas livres</span></div><div id="s23-tg3" class="s23-tg" style="top:880px"><span class="s23-n">3</span><span>lives agora</span></div><div id="s23-tg4" class="s23-tg" style="top:1020px"><span class="s23-n">4</span><span>rede ok em cada IP</span></div>
+<div id="s23-sel"><i></i>Tudo normal</div>
+</div>
+<div id="s23-p2">
+<div id="s23-ttl2" class="center serif" style="top:340px;font-size:72px;color:var(--forest)">E se um IP cair?</div>
+<div id="s23-c1" class="s23-card" style="top:450px"><div id="s23-b1" class="s23-bad"></div>
+<div class="s23-nm">IP 1</div>
+<div class="s23-pill" style="right:44px"><span id="s23-po1" class="s23-p s23-pok"><i class="s23-pd"></i>Rede ok</span><span id="s23-pb1" class="s23-p s23-pbad"><i class="s23-pd"></i>Sem resposta</span></div>
+<div class="s23-dot" style="left:50px"><span id="s23-g10" class="s23-dg"></span><span id="s23-x10" class="s23-dx"></span></div><div class="s23-dot" style="left:162px"><span id="s23-g11" class="s23-dg"></span><span id="s23-x11" class="s23-dx"></span></div><div class="s23-dot" style="left:274px"><span id="s23-g12" class="s23-dg"></span><span id="s23-x12" class="s23-dx"></span></div><div class="s23-dot" style="left:386px"><span id="s23-g13" class="s23-dg"></span><span id="s23-x13" class="s23-dx"></span></div><div class="s23-dot" style="left:498px"><span id="s23-g14" class="s23-dg"></span><span id="s23-x14" class="s23-dx"></span></div><div class="s23-dot" style="left:610px"><span id="s23-g15" class="s23-dg"></span><span id="s23-x15" class="s23-dx"></span></div><div class="s23-dot" style="left:722px"><span id="s23-g16" class="s23-dg"></span><span id="s23-x16" class="s23-dx"></span></div>
+<div class="s23-st"><span id="s23-so1" class="s23-so">moderando as criadoras</span><span id="s23-sb1" class="s23-sbd">sem moderação</span></div></div><div id="s23-c2" class="s23-card" style="top:930px"><div id="s23-b2" class="s23-bad"></div>
+<div class="s23-nm">IP 2</div>
+<div class="s23-pill" style="right:44px"><span id="s23-po2" class="s23-p s23-pok"><i class="s23-pd"></i>Rede ok</span><span id="s23-pb2" class="s23-p s23-pbad"><i class="s23-pd"></i>Sem resposta</span></div>
+<div class="s23-dot" style="left:50px"><span id="s23-g20" class="s23-dg"></span><span id="s23-x20" class="s23-dx"></span></div><div class="s23-dot" style="left:162px"><span id="s23-g21" class="s23-dg"></span><span id="s23-x21" class="s23-dx"></span></div><div class="s23-dot" style="left:274px"><span id="s23-g22" class="s23-dg"></span><span id="s23-x22" class="s23-dx"></span></div><div class="s23-dot" style="left:386px"><span id="s23-g23" class="s23-dg"></span><span id="s23-x23" class="s23-dx"></span></div><div class="s23-dot" style="left:498px"><span id="s23-g24" class="s23-dg"></span><span id="s23-x24" class="s23-dx"></span></div><div class="s23-dot" style="left:610px"><span id="s23-g25" class="s23-dg"></span><span id="s23-x25" class="s23-dx"></span></div><div class="s23-dot" style="left:722px"><span id="s23-g26" class="s23-dg"></span><span id="s23-x26" class="s23-dx"></span></div>
+<div class="s23-st"><span id="s23-so2" class="s23-so">moderando as criadoras</span><span id="s23-sb2" class="s23-sbd">sem moderação</span></div></div>
+<div id="s23-rec"></div>
+<div id="s23-cap1" class="s23-cap">só as criadoras <em>daquele IP</em></div>
+<div id="s23-cap2" class="s23-cap"><em>sem moderação</em> até ele voltar</div>
+<div id="s23-cap3" class="s23-cap">o sistema <em>volta sozinho</em></div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+HF.draw(tl, "#s23-orn", 0.3, 1.8);
+tl.fromTo("#s23-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+HF.rise(tl, "#s23-kick", 0.3, { y: 30, d: 0.9 });
+tl.fromTo("#s23-pw", { opacity: 0, y: 90, scale: 0.7 }, { opacity: 1, y: 0, scale: 0.9, duration: 1.2, ease: "power3.out" }, 0.3);
+tl.fromTo("#s23-phone", { rotateY: 12 }, { rotateY: 0, duration: 1.6, ease: "power3.out" }, 0.3);
+HF.rise(tl, "#s23-ttl", 0.8, { y: 24, d: 0.8 });
+[[1,2.7],[2,3.8],[3,5.2],[4,7.0]].forEach(([i,t])=>{
+  tl.fromTo("#s23-ring"+i, { opacity:0, scale:1.25, transformOrigin:"50% 50%" }, { opacity:1, scale:1, duration:0.7, ease:"power3.out" }, t);
+  HF.pop(tl, "#s23-nb"+i, t+0.1, { d:0.5, y:0 });
+  HF.pop(tl, "#s23-tg"+i, t, { d:0.7, y:24 });
+});
+HF.pop(tl, "#s23-sel", 1.9, { d:0.7, y:20 });
+/* troca de fase */
+tl.to("#s23-p1", { opacity:0, duration:0.6, ease:"power1.in" }, 8.1);
+tl.to("#s23-pw", { x:-120, scale:0.7, duration:0.7, ease:"power2.in" }, 8.0);
+tl.fromTo("#s23-p2", { opacity:0 }, { opacity:1, duration:0.5, ease:"power1.out" }, 8.4);
+tl.fromTo("#s23-c1", { opacity:0, y:50 }, { opacity:1, y:0, duration:0.8, ease:"power3.out" }, 8.5);
+tl.fromTo("#s23-c2", { opacity:0, y:50 }, { opacity:1, y:0, duration:0.8, ease:"power3.out" }, 8.7);
+tl.fromTo("#s23-ttl2", { opacity:0, y:30 }, { opacity:1, y:0, duration:0.8, ease:"power3.out" }, 8.5);
+/* IP 1 cai */
+const T=9.3;
+tl.to("#s23-b1", { opacity:1, duration:0.5 }, T);
+tl.to("#s23-po1", { opacity:0, duration:0.4 }, T);
+tl.to("#s23-pb1", { opacity:1, duration:0.4 }, T);
+tl.fromTo("#s23-pb1", { scale:0.9, transformOrigin:"100% 50%" }, { scale:1, duration:0.5, ease:"back.out(1.6)" }, T);
+for(let j=0;j<7;j++){
+  const t=10.0+j*0.22;
+  tl.to("#s23-g1"+j, { opacity:0, duration:0.4 }, t);
+  tl.to("#s23-x1"+j, { opacity:1, duration:0.4 }, t);
+}
+tl.to("#s23-so1", { opacity:0, duration:0.4 }, 11.4);
+tl.to("#s23-sb1", { opacity:1, duration:0.5 }, 11.6);
+HF.rise(tl, "#s23-cap1", 9.8, { y:24, d:0.7 });
+tl.to("#s23-so2", { scale:1.0, duration:0.1 }, 10.0);
+tl.to("#s23-cap1", { opacity:0, y:-14, duration:0.5, ease:"power1.in" }, 11.5);
+HF.rise(tl, "#s23-cap2", 11.8, { y:24, d:0.7 });
+tl.to("#s23-cap2", { opacity:0, y:-14, duration:0.5, ease:"power1.in" }, 13.7);
+/* volta sozinho */
+const R=14.0;
+tl.to("#s23-b1", { opacity:0, duration:0.6 }, R);
+tl.to("#s23-pb1", { opacity:0, duration:0.4 }, R);
+tl.to("#s23-po1", { opacity:1, duration:0.5 }, R+0.1);
+for(let j=0;j<7;j++){
+  const t=R+0.15+j*0.1;
+  tl.to("#s23-x1"+j, { opacity:0, duration:0.35 }, t);
+  tl.to("#s23-g1"+j, { opacity:1, duration:0.35 }, t);
+}
+tl.to("#s23-sb1", { opacity:0, duration:0.4 }, R+0.5);
+tl.to("#s23-so1", { opacity:1, duration:0.5 }, R+0.9);
+tl.fromTo("#s23-rec", { opacity:0, scale:1.0, transformOrigin:"50% 50%" }, { opacity:0.9, scale:1.0, duration:0.4 }, R);
+tl.to("#s23-rec", { opacity:0, scale:1.06, duration:0.9, ease:"power1.out" }, R+0.5);
+HF.rise(tl, "#s23-cap3", 14.0, { y:24, d:0.7 });
+window.__timelines["s23"] = tl;
+</script>
+</template></body></html>

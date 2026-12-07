@@ -1,0 +1,62 @@
+<template>
+<style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+#root{position:absolute;inset:0;background:var(--paper);overflow:hidden}
+#s15-kick{top:262px}
+#s15-title{top:318px;font-size:116px;color:var(--forest);line-height:1.1}
+#s15-ph{position:absolute;left:36px;top:540px;width:600px;height:1298px;transform-origin:0 0}
+#s15-tilt{position:absolute;left:0;top:0;width:600px;height:1298px}
+#s15-ph .phone{left:0;top:0}
+#s15-list{position:absolute;left:490px;top:590px;width:490px}
+.s15-it{position:absolute;left:0;width:530px;height:190px;opacity:0}
+.s15-ic{position:absolute;left:0;top:36px;width:96px;height:96px;border-radius:48px;background:var(--paper2);border:4px solid var(--goldL);display:flex;align-items:center;justify-content:center;box-shadow:0 18px 30px -16px rgba(0,0,0,.4)}
+.s15-t{position:absolute;left:116px;top:18px;font-family:"Fraunces",serif;font-weight:700;font-size:50px;line-height:1.05;color:var(--forest);white-space:nowrap}
+.s15-s{position:absolute;left:116px;top:84px;font-family:"Source Sans 3",sans-serif;font-weight:700;font-size:38px;color:var(--terra);white-space:nowrap}
+.s15-ln{position:absolute;left:116px;width:380px;height:3px;background:var(--rule);opacity:0}
+#s15-note{left:490px;top:1300px;font-size:38px;font-weight:700;color:var(--muted);opacity:0;position:absolute}
+#s15-hl{position:absolute;left:16px;top:690px;width:568px;height:140px;border:6px solid var(--terra);border-radius:18px;opacity:0}
+#s15-fox{left:800px;top:1360px;width:200px}
+</style>
+<div id="root" data-composition-id="s15" data-width="1080" data-height="1920">
+<svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round">
+<path id="s15-v1" d="M1060 300 C 1020 220, 1030 160, 1000 100" opacity=".6"/>
+<path id="s15-v2" d="M20 1900 C 80 1760, 20 1620, 80 1500" opacity=".7"/>
+<path id="s15-v3" d="M560 1560 C 640 1600, 760 1540, 1000 1580" opacity=".7"/>
+</svg>
+<div id="s15-kick" class="center kicker">a cada live que acaba</div>
+<div id="s15-title" class="center serif">Resumo da live</div>
+<div id="s15-ph">
+<div id="s15-tilt">
+<div class="phone"><div class="screen">
+<video id="s15-vid" class="clip" src="assets/clips/k11.mp4" data-start="0" data-duration="6.075" data-media-start="7.8" muted playsinline></video>
+</div></div>
+
+</div></div>
+<div id="s15-list">
+<div class="s15-it" id="s15-i1" style="top:0"><div class="s15-ic"><svg width="54" height="54" viewBox="0 0 92 92" fill="none" stroke="#A8461F" stroke-width="6" stroke-linecap="round"><circle cx="46" cy="46" r="36"/><path d="M46 24 V46 L62 56"/></svg></div><div class="s15-t">duração</div><div class="s15-s">quanto tempo durou</div></div>
+<div class="s15-ln" id="s15-l1" style="top:200px"></div>
+<div class="s15-it" id="s15-i2" style="top:215px"><div class="s15-ic"><svg width="54" height="54" viewBox="0 0 92 92" fill="none" stroke="#A8461F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18 H80 V62 H44 L26 78 V62 H12Z"/><path d="M28 34 H64 M28 46 H52"/></svg></div><div class="s15-t">mensagens vistas</div><div class="s15-s">chat monitorado</div></div>
+<div class="s15-ln" id="s15-l2" style="top:415px"></div>
+<div class="s15-it" id="s15-i3" style="top:430px"><div class="s15-ic"><svg width="54" height="54" viewBox="0 0 92 92" fill="none" stroke="#A8461F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M46 8 L78 20 V46 C78 66 62 78 46 85 C30 78 14 66 14 46 V20Z"/><path d="M32 46 L42 56 L61 36"/></svg></div><div class="s15-t">moderações</div><div class="s15-s">o que o robô fez</div></div>
+</div>
+<div id="s15-note" class="sans">resumo no histórico da conta</div>
+<img id="s15-fox" class="abs" src="assets/fox_head_calm.webp" alt=""/>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+HF.draw(tl,"#s15-v1",0.3,1.6);HF.draw(tl,"#s15-v2",0.5,1.6);HF.draw(tl,"#s15-v3",3.0,1.4);
+HF.rise(tl,"#s15-kick",0.3,{y:30,d:0.7});
+HF.rise(tl,"#s15-title",1.0,{y:40,d:0.9});
+tl.fromTo("#s15-ph",{opacity:0,y:60,scale:0.66,rotationY:-10},{opacity:1,y:0,scale:0.7,duration:1.0,ease:"power3.out"},0.6);
+tl.fromTo("#s15-tilt",{rotationY:-12},{rotationY:-8,duration:5,ease:"sine.inOut"},0.6);
+tl.fromTo("#s15-i1",{opacity:0,x:-40},{opacity:1,x:0,duration:0.8,ease:"power3.out"},2.5);
+tl.fromTo("#s15-l1",{opacity:0},{opacity:1,duration:0.4},3.2);
+tl.fromTo("#s15-i2",{opacity:0,x:-40},{opacity:1,x:0,duration:0.8,ease:"power3.out"},3.35);
+tl.fromTo("#s15-l2",{opacity:0},{opacity:1,duration:0.4},4.0);
+tl.fromTo("#s15-i3",{opacity:0,x:-40},{opacity:1,x:0,duration:0.8,ease:"power3.out"},4.55);
+tl.fromTo("#s15-note",{opacity:0},{opacity:1,duration:0.6},2.0);
+HF.pop(tl,"#s15-fox",4.6,{d:0.8,y:40});
+window.__timelines["s15"]=tl;
+</script>
+</template>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+        #root { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 38%, #2D5242 0%, #1F3A2E 70%); overflow: hidden; }
+        #s30-t1, #s30-t2 { left: 70px; width: 940px; top: 250px; font-size: 110px; line-height: 1.08; color: var(--paper2); }
+        #s30-tab { left: 150px; top: 520px; width: 780px; height: 130px; border-radius: 65px; background: var(--paper2); border: 3px solid var(--rule); box-shadow: 0 30px 50px -20px rgba(0,0,0,.6); }
+        #s30-tabtxt { left: 70px; top: 0; height: 130px; line-height: 130px; font-size: 56px; font-weight: 600; color: var(--forest); font-family: "Source Sans 3", sans-serif; }
+        #s30-tabdot { left: 34px; top: 49px; width: 32px; height: 32px; border-radius: 16px; background: var(--goldL); }
+        #s30-x { right: 26px; top: 21px; width: 88px; height: 88px; border-radius: 44px; background: var(--sage); }
+        #s30-xs { left: 0; top: 0; }
+        #s30-ph { left: 90px; top: 560px; width: 372px; height: 805px; }
+        #s30-phs { left: 0; top: 0; width: 600px; height: 1298px; transform-origin: 0 0; }
+        .s30-chip { height: 92px; padding: 0 30px; border-radius: 46px; display: flex; align-items: center; gap: 16px; font-family: "Source Sans 3", sans-serif; font-weight: 700; font-size: 44px; box-sizing: border-box; white-space: nowrap; }
+        #s30-srv { left: 520px; top: 600px; background: var(--goldL); color: var(--forest); }
+        #s30-live { left: 520px; top: 716px; background: var(--terra); color: var(--paper2); }
+        #s30-live i { width: 20px; height: 20px; border-radius: 10px; background: var(--paper2); display: block; }
+        .s30-row { left: 520px; width: 490px; height: 100px; border-radius: 20px; background: var(--sage); display: flex; align-items: center; gap: 16px; padding: 0 24px; box-sizing: border-box; font-family: "Source Sans 3", sans-serif; font-size: 42px; font-weight: 700; color: var(--forest); }
+        .s30-row b { font-family: "Fraunces", serif; font-weight: 700; color: var(--terra); }
+        .s30-row em { font-style: normal; font-weight: 600; color: var(--muted); }
+        #s30-r1 { top: 840px; } #s30-r2 { top: 956px; } #s30-r3 { top: 1072px; }
+        #s30-fox { left: 580px; top: 1195px; width: 400px; }
+        .s30-z { font-family: "Fraunces", serif; font-weight: 700; color: var(--goldL); }
+        #s30-z1 { left: 935px; top: 1250px; font-size: 56px; } #s30-z2 { left: 975px; top: 1195px; font-size: 70px; }
+        #s30-sub { left: 70px; width: 440px; top: 1395px; font-size: 46px; line-height: 1.2; font-weight: 600; color: var(--goldL); font-family: "Source Sans 3", sans-serif; }
+      </style>
+      <div id="root" data-composition-id="s30" data-width="1080" data-height="1920">
+        <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920" fill="#D2B568">
+          <circle cx="110" cy="420" r="5" opacity=".8"/><circle cx="960" cy="470" r="4" opacity=".7"/><circle cx="880" cy="380" r="6" opacity=".6"/>
+          <circle cx="1000" cy="1000" r="4" opacity=".7"/><circle cx="60" cy="1500" r="5" opacity=".6"/>
+          <path d="M1000 300 l7 -18 l7 18 l18 7 l-18 7 l-7 18 l-7 -18 l-18 -7z" opacity=".6"/>
+          <path d="M980 1420 l7 -18 l7 18 l18 7 l-18 7 l-7 18 l-7 -18 l-18 -7z" opacity=".6"/>
+        </svg>
+        <svg class="abs" style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round">
+          
+          <path id="s30-v2" d="M1100 1560 C 980 1480, 1020 1400, 950 1330" opacity=".6"/>
+        </svg>
+        <div id="s30-t1" class="center serif">Pode fechar a aba.</div>
+        <div id="s30-t2" class="center serif">O robô continua.</div>
+        <div id="s30-tab" class="abs">
+          <div id="s30-tabdot" class="abs"></div>
+          <div id="s30-tabtxt" class="abs">Átila Client</div>
+          <div id="s30-x" class="abs"><svg id="s30-xs" class="abs" width="88" height="88" viewBox="0 0 88 88" fill="none" stroke="#1F3A2E" stroke-width="6" stroke-linecap="round"><path d="M29 29 L59 59"/><path d="M59 29 L29 59"/></svg></div>
+        </div>
+        <div id="s30-ph" class="abs">
+          <div id="s30-phs" class="phone"><div class="screen"><video id="s30-vid" class="clip" src="assets/clips/k08.mp4" data-start="0" data-duration="5.34" data-media-start="20" muted playsinline></video></div></div>
+        </div>
+        <div id="s30-srv" class="abs s30-chip">No servidor</div>
+        <div id="s30-live" class="abs s30-chip"><i id="s30-ldot"></i>Moderando ao vivo</div>
+        <div id="s30-r1" class="abs s30-row"><b>Silenciou</b><em>ch4t4</em></div>
+        <div id="s30-r2" class="abs s30-row"><b>Baniu</b><em>SP4M</em></div>
+        <div id="s30-r3" class="abs s30-row"><b>Silenciou</b><em>passa.zap</em></div>
+        <img id="s30-fox" class="abs" src="assets/fox_sleeping.webp" alt="" />
+        <div id="s30-z1" class="abs s30-z">z</div><div id="s30-z2" class="abs s30-z">Z</div>
+        <div id="s30-sub" class="abs">enquanto você descansa</div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        HF.draw(tl, "#s30-v2", 0.4, 1.6);
+        tl.fromTo("#s30-phs", { scale: 0.62 }, { scale: 0.62, duration: 0.01 }, 0);
+        HF.rise(tl, "#s30-t1", 0.3, { y: 40, d: 0.7 });
+        HF.pop(tl, "#s30-tab", 0.35, { d: 0.6, y: 40 });
+        tl.to("#s30-x", { scale: 0.82, duration: 0.14, ease: "power2.in", transformOrigin: "50% 50%" }, 0.8);
+        tl.to("#s30-x", { scale: 1, duration: 0.2, ease: "power2.out" }, 0.94);
+        tl.to("#s30-tab", { scaleY: 0.05, scaleX: 0.92, opacity: 0, duration: 0.45, ease: "power3.in", transformOrigin: "50% 50%" }, 1.0);
+        tl.to("#s30-t1", { opacity: 0, y: -30, duration: 0.4, ease: "power2.in" }, 1.05);
+        HF.rise(tl, "#s30-t2", 1.35, { y: 40, d: 0.8 });
+        HF.pop(tl, "#s30-ph", 1.3, { d: 0.8, y: 60 });
+        HF.pop(tl, "#s30-srv", 1.9, { d: 0.5, y: 24 });
+        HF.pop(tl, "#s30-live", 2.4, { d: 0.5, y: 24 });
+        tl.fromTo("#s30-ldot", { opacity: 1 }, { opacity: 0.25, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: 3 }, 2.6);
+        HF.rise(tl, "#s30-r1", 2.8, { y: 50, d: 0.7 });
+        HF.rise(tl, "#s30-r2", 3.3, { y: 50, d: 0.7 });
+        HF.rise(tl, "#s30-r3", 3.8, { y: 50, d: 0.7 });
+        tl.fromTo("#s30-fox", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.9, ease: "power3.out" }, 4.0);
+        ["#s30-z1", "#s30-z2"].forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 20 }, { opacity: 0.9, y: -10, duration: 0.8, ease: "sine.out" }, 4.3 + i * 0.3));
+        HF.rise(tl, "#s30-sub", 4.1, { y: 24, d: 0.7 });
+        window.__timelines["s30"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

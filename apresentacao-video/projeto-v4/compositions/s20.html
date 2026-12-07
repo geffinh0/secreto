@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s20-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 600px 800px at 800px 840px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s20-kick { top:230px; font-size:40px; }
+        #s20-pw { position:absolute; left:575px; top:330px; width:600px; height:1298px; transform-origin:0 0; perspective:1800px; }
+        #s20-phone { left:0; top:0; transform-origin:50% 50%; }
+        .s20-vw { position:absolute; left:0; top:0; width:568px; height:1266px; }
+        .s20-card { position:absolute; left:60px; width:490px; height:222px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-left:10px solid var(--goldL); border-radius:26px; padding:14px 22px 0 22px; box-shadow:0 24px 40px -22px rgba(31,58,46,.5); font-family:"Source Sans 3",sans-serif; }
+        .s20-card h4 { margin:0 0 4px; font-family:"Fraunces",serif; font-weight:700; font-size:46px; color:var(--forest); line-height:1.1; }
+        .s20-card h4 i { font-style:normal; font-family:"Source Sans 3",sans-serif; font-weight:600; font-size:38px; color:var(--muted); margin-left:10px; }
+        .s20-l { display:flex; align-items:center; gap:12px; font-weight:700; font-size:38px; line-height:1.18; color:var(--forest); padding:0 8px; margin:1px -8px; border-radius:10px; white-space:nowrap; }
+        .s20-l b { font-weight:600; color:var(--muted); min-width:128px; display:inline-block; }
+        .s20-l .d { width:20px; height:20px; border-radius:10px; background:var(--ok); flex:none; }
+        .s20-l .d.off { background:var(--rule); }
+        #s20-title { position:absolute; left:60px; top:300px; width:500px; font-family:"Fraunces",serif; font-weight:700; font-size:76px; line-height:1.05; color:var(--forest); }
+        #s20-title em { font-style:normal; color:var(--terra); }
+        #s20-btn { position:absolute; left:60px; top:590px; width:500px; height:150px; box-sizing:border-box; border-radius:40px; background:var(--terra); color:var(--paper2); font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:46px; line-height:1.1; display:flex; align-items:center; gap:20px; padding:0 30px; box-shadow:0 22px 36px -16px rgba(143,58,24,.7); }
+        #s20-tkt { position:absolute; left:60px; top:790px; width:500px; height:520px; transform-origin:50% 0; }
+        #s20-tbody { position:absolute; inset:0; background:var(--paper2); border:3px solid var(--gold); box-sizing:border-box; padding:34px 34px 0; font-family:"Source Sans 3",sans-serif; box-shadow:0 36px 50px -26px rgba(31,58,46,.6);
+          -webkit-mask:radial-gradient(circle 14px at 14px 100%, transparent 98%, #000) 0 100%/28px 100% no-repeat; mask:none; border-radius:18px 18px 0 0; }
+        #s20-tbody h5 { margin:0; font-family:"Fraunces",serif; font-weight:700; font-size:52px; color:var(--forest); line-height:1.05; }
+        #s20-pw2 { margin-top:26px; position:relative; height:104px; border-radius:16px; background:var(--sage); border:3px dashed var(--gold); display:flex; align-items:center; justify-content:center; font-family:"Fraunces",serif; font-weight:700; font-size:72px; letter-spacing:.14em; color:var(--forest); overflow:hidden; }
+        #s20-dots { display:block; white-space:nowrap; }
+        #s20-note { margin-top:132px; font-weight:700; font-size:40px; line-height:1.15; color:var(--forest); }
+        #s20-serr { position:absolute; left:0; bottom:-26px; width:500px; height:28px; }
+        #s20-seal { left:150px; top:1035px; height:92px; box-sizing:border-box; display:flex; align-items:center; justify-content:center; font-size:46px; padding:0 26px; border-width:7px; position:absolute; line-height:1; color:var(--terra); white-space:nowrap; }
+        #s20-lines { left:0; top:0; }
+      </style>
+      <div id="root" data-composition-id="s20" data-width="1080" data-height="1920">
+        <div id="s20-glow" class="abs" data-layout-allow-occlusion></div>
+        <div id="s20-kick" class="center kicker">Aba Usuários</div>
+        <svg id="s20-lines" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round">
+          <path id="s20-orn" d="M70 1520 H420 M660 1520 H1010 M470 1525 C 510 1480, 570 1480, 610 1525" />
+        </svg>
+
+        <div id="s20-c1" class="s20-card" style="top:300px"><h4>Aurora<i>@aurora</i></h4>
+          <div class="s20-l r"><b>Robô</b><span class="d"></span>Ativo</div>
+          <div class="s20-l a"><b>Agência</b>Aurora</div>
+          <div class="s20-l f"><b>Favorita</b>@estrela</div></div>
+        <div id="s20-c2" class="s20-card" style="top:540px"><h4>Luna<i>@luna.live</i></h4>
+          <div class="s20-l r"><b>Robô</b><span class="d off"></span>Não config.</div>
+          <div class="s20-l a"><b>Agência</b>Lume</div>
+          <div class="s20-l f"><b>Favorita</b>nenhuma</div></div>
+        <div id="s20-c3" class="s20-card" style="top:780px"><h4>Bia<i>@bia.ao.vivo</i></h4>
+          <div class="s20-l r"><b>Robô</b><span class="d"></span>Ativo</div>
+          <div class="s20-l a"><b>Agência</b>Horizonte</div>
+          <div class="s20-l f"><b>Favorita</b>@lua_br</div></div>
+        <div id="s20-c4" class="s20-card" style="top:1020px"><h4>Clara<i>@clara</i></h4>
+          <div class="s20-l r"><b>Robô</b><span class="d off"></span>Offline</div>
+          <div class="s20-l a"><b>Agência</b>Lume</div>
+          <div class="s20-l f"><b>Favorita</b>@estrela</div></div>
+
+        <div id="s20-pw">
+          <div id="s20-phone" class="phone">
+            <div class="screen">
+              <div class="s20-vw" id="s20-wa"><video id="s20-va" class="clip" src="assets/clips/a03.mp4" data-start="0" data-duration="7.9" data-media-start="0" muted playsinline></video></div>
+              <div class="s20-vw" id="s20-wb"><video id="s20-vb" class="clip" src="assets/clips/a03.mp4" data-start="7.5" data-duration="2.3" data-media-start="10.0" muted playsinline></video></div>
+              <div class="s20-vw" id="s20-wc"><video id="s20-vc" class="clip" src="assets/clips/a03.mp4" data-start="9.5" data-duration="3.215" data-media-start="15.0" muted playsinline></video></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="s20-title">Esqueceu a <em>senha?</em></div>
+        <div id="s20-btn"><svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#FBF6EA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="28" width="36" height="28" rx="6"/><path d="M22 28 V20 a10 10 0 0 1 19 -4"/></svg><span>Liberar troca de senha</span></div>
+        <div id="s20-tkt">
+          <div id="s20-tbody">
+            <h5>Senha provisória</h5>
+            <div id="s20-pw2"><span id="s20-dots">••••••••</span></div>
+            <div id="s20-note">ele cria a própria senha</div>
+          </div>
+          <svg id="s20-serr" viewBox="0 0 500 28" preserveAspectRatio="none"><path d="M0 0 H500 V4 L486 28 L472 4 L458 28 L444 4 L430 28 L416 4 L402 28 L388 4 L374 28 L360 4 L346 28 L332 4 L318 28 L304 4 L290 28 L276 4 L262 28 L248 4 L234 28 L220 4 L206 28 L192 4 L178 28 L164 4 L150 28 L136 4 L122 28 L108 4 L94 28 L80 4 L66 28 L52 4 L38 28 L24 4 L10 28 L0 4 Z" fill="#FBF6EA" stroke="#9A7B2F" stroke-width="3" stroke-linejoin="round"/></svg>
+        </div>
+        <div id="s20-seal" class="stamp">uso único</div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        const hl = (sel, t) => { tl.to(sel, { backgroundColor: "#E9D9A6", duration: 0.4 }, t); tl.to(sel, { backgroundColor: "rgba(233,217,166,0)", duration: 0.5 }, t + 1.1); };
+        HF.draw(tl, "#s20-orn", 0.3, 1.8);
+        tl.fromTo("#s20-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+        HF.rise(tl, "#s20-kick", 0.3, { y: 30, d: 0.9 });
+        tl.fromTo("#s20-pw", { opacity: 0, y: 90, scale: 0.7 }, { opacity: 1, y: 0, scale: 0.74, duration: 1.2, ease: "power3.out" }, 0.3);
+        tl.fromTo("#s20-phone", { rotateY: -14 }, { rotateY: -7, duration: 1.4, ease: "power3.out" }, 0.3);
+        tl.to("#s20-pw", { scale: 0.77, duration: 11, ease: "sine.inOut" }, 1.6);
+        tl.fromTo("#s20-wb", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.inOut" }, 7.5);
+        tl.fromTo("#s20-wc", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.inOut" }, 9.5);
+        ["#s20-c1", "#s20-c2", "#s20-c3", "#s20-c4"].forEach((c, i) => HF.pop(tl, c, 1.2 + i * 0.5, { d: 0.7, y: 36 }));
+        hl(".s20-l.r", 2.9); hl(".s20-l.a", 4.0); hl(".s20-l.f", 4.9);
+        tl.to([".s20-card"], { opacity: 0, x: -50, duration: 0.6, ease: "power2.in", stagger: 0.06 }, 6.3);
+        HF.rise(tl, "#s20-title", 6.7, { y: 40, d: 0.8 });
+        HF.pop(tl, "#s20-btn", 7.9, { d: 0.7, y: 30 });
+        tl.to("#s20-btn", { scale: 0.95, duration: 0.18, ease: "power2.in", transformOrigin: "50% 50%" }, 8.9);
+        tl.to("#s20-btn", { scale: 1, duration: 0.3, ease: "back.out(2)" }, 9.07);
+        tl.fromTo("#s20-tkt", { opacity: 0, scaleY: 0.1 }, { opacity: 1, scaleY: 1, duration: 0.9, ease: "power3.out" }, 9.5);
+        tl.fromTo("#s20-dots", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.9, ease: "steps(8)" }, 10.5);
+        tl.fromTo("#s20-seal", { opacity: 0, scale: 1.8, rotation: -20 }, { opacity: 0.92, scale: 1, rotation: -8, duration: 0.45, ease: "power3.in", transformOrigin: "50% 50%" }, 11.5);
+        HF.rise(tl, "#s20-note", 11.9, { y: 16, d: 0.5 });
+        window.__timelines["s20"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

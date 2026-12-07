@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+        #root { position:absolute; inset:0; background:radial-gradient(ellipse 800px 700px at 540px 760px, var(--sage) 0%, rgba(227,232,214,0) 100%), var(--paper); overflow:hidden; }
+        #s27-kick { position:absolute; left:70px; top:262px; font-size:36px; opacity:0; }
+        #s27-st { left:auto; right:70px; top:244px; z-index:5; font-size:42px; color:var(--gold); border-width:6px; padding:2px 22px; opacity:0; }
+        .s27-col { position:absolute; top:340px; width:450px; height:900px; box-sizing:border-box; border-radius:36px; background:var(--paper2); border:4px solid var(--gold); box-shadow:0 40px 60px -30px rgba(31,58,46,.55); }
+        .s27-col:before { content:""; position:absolute; inset:12px; border:2px solid var(--goldL); border-radius:25px; }
+        #s27-c1 { left:70px; } #s27-c2 { left:560px; }
+        .s27-h { position:absolute; left:0; width:450px; top:34px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:80px; color:var(--forest); line-height:1; }
+        .s27-s { position:absolute; left:0; width:450px; top:122px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; color:var(--muted); }
+        .s27-r { position:absolute; left:34px; width:382px; height:84px; display:flex; align-items:center; justify-content:space-between; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; color:var(--forest); border-bottom:3px dashed var(--rule); }
+        .s27-r b { font-family:"Fraunces",serif; font-weight:700; font-size:50px; color:var(--forest2); }
+        .s27-r i { font-style:normal; color:var(--gold); margin-right:12px; }
+        .s27-ln { position:absolute; left:34px; top:470px; width:382px; height:12px; }
+        .s27-sum { position:absolute; left:0; width:450px; top:490px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:90px; color:var(--terra); line-height:1; letter-spacing:-0.02em; }
+        .s27-mo { position:absolute; left:0; width:450px; top:604px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:44px; color:var(--forest); }
+        .s27-day { position:absolute; left:0; width:450px; top:670px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:46px; color:var(--forest); }
+        .s27-day b { color:var(--terra); font-family:"Fraunces",serif; font-size:54px; }
+        .s27-per { position:absolute; left:28px; top:746px; width:394px; height:136px; box-sizing:border-box; border-radius:26px; background:var(--forest); border:3px solid var(--goldL); text-align:center; }
+        .s27-per .n { position:absolute; left:0; width:394px; top:6px; font-family:"Fraunces",serif; font-weight:700; font-size:70px; color:var(--goldL); line-height:1.1; }
+        .s27-per .t { position:absolute; left:0; width:394px; top:78px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:38px; color:var(--paper2); }
+        #s27-arrow { position:absolute; left:0; top:1262px; width:1080px; height:130px; }
+        #s27-fin { position:absolute; left:70px; width:940px; top:1388px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:62px; line-height:1.12; color:var(--forest); }
+        #s27-fin b { color:var(--terra); }
+        #s27-fin2 { display:block; }
+      </style>
+      <div id="root" data-composition-id="s27" data-width="1080" data-height="1920">
+                <div id="s27-kick" class="kicker">Custos · a soma</div>
+        <div id="s27-st" class="stamp">estimativa</div>
+
+        <div id="s27-c1" class="s27-col">
+          <div class="s27-h" id="s27-h1">1 IP</div>
+          <div class="s27-s" id="s27-s1">7 criadoras</div>
+          <div class="s27-r" id="s27-a1" style="top:196px"><span>servidor</span><b>R$ 35</b></div>
+          <div class="s27-r" id="s27-a2" style="top:286px"><span><i>+</i>domínio</span><b>R$ 5</b></div>
+          <div class="s27-r" id="s27-a3" style="top:376px"><span><i>+</i>IP fixo</span><b>R$ 30</b></div>
+          <svg class="s27-ln" viewBox="0 0 382 12"><path id="s27-l1" d="M4 6 C100 0 280 12 378 6" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"/></svg>
+          <div class="s27-sum" id="s27-t1">≈ R$ 70</div>
+          <div class="s27-mo" id="s27-m1">por mês</div>
+          <div class="s27-day" id="s27-d1">≈ <b>R$ 2</b> por dia</div>
+          <div class="s27-per" id="s27-p1"><div class="n">≈ R$ 10</div><div class="t">por criadora</div></div>
+        </div>
+
+        <div id="s27-c2" class="s27-col">
+          <div class="s27-h" id="s27-h2">2 IPs</div>
+          <div class="s27-s" id="s27-s2">14 criadoras</div>
+          <div class="s27-r" id="s27-b1" style="top:196px"><span>servidor</span><b>R$ 35</b></div>
+          <div class="s27-r" id="s27-b2" style="top:286px"><span><i>+</i>domínio</span><b>R$ 5</b></div>
+          <div class="s27-r" id="s27-b3" style="top:376px"><span><i>+</i>2 IPs</span><b>R$ 60</b></div>
+          <svg class="s27-ln" viewBox="0 0 382 12"><path id="s27-l2" d="M4 6 C100 0 280 12 378 6" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"/></svg>
+          <div class="s27-sum" id="s27-t2">≈ R$ 100</div>
+          <div class="s27-mo" id="s27-m2">por mês</div>
+          <div class="s27-per" id="s27-p2"><div class="n">≈ R$ 7</div><div class="t">por criadora</div></div>
+        </div>
+
+        <svg id="s27-arrow" viewBox="0 0 1080 130">
+          <path id="s27-ap" d="M250 14 C420 20 600 30 800 96" fill="none" stroke="#A8461F" stroke-width="7" stroke-linecap="round"/>
+          <path id="s27-ah" d="M752 100 L812 106 L800 44" fill="none" stroke="#A8461F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div id="s27-fin"><span id="s27-fin1">quanto mais criadoras,</span><span id="s27-fin2">menor o <b>custo de cada uma</b></span></div>
+      </div>
+      <script>
+        window.__timelines = window.__timelines || {};
+        const tl = gsap.timeline({ paused:true });
+        tl.to("#s27-kick", { opacity:1, duration:0.6 }, 0.3);
+        tl.fromTo("#s27-st", { opacity:0, scale:1.8, rotation:-14 }, { opacity:0.92, scale:1, rotation:-8, duration:0.5, ease:"back.out(1.4)" }, 0.6);
+        // coluna 1
+        HF.pop(tl, "#s27-c1", 0.6, { d:0.9, y:50 });
+        HF.pop(tl, "#s27-h1", 1.0, { d:0.6, y:16 });
+        HF.rise(tl, "#s27-s1", 1.5, { y:20, d:0.6 });
+        HF.rise(tl, "#s27-a1", 1.9, { y:24, d:0.6 });
+        HF.rise(tl, "#s27-a2", 2.2, { y:24, d:0.6 });
+        HF.rise(tl, "#s27-a3", 2.5, { y:24, d:0.6 });
+        HF.draw(tl, "#s27-l1", 3.0, 0.7);
+        HF.pop(tl, "#s27-t1", 3.2, { d:0.8, s:0.8 });
+        HF.rise(tl, "#s27-m1", 3.8, { y:20, d:0.6 });
+        HF.rise(tl, "#s27-d1", 4.7, { y:24, d:0.7 });
+        HF.pop(tl, "#s27-p1", 6.2, { d:0.8, y:30 });
+        // coluna 2
+        HF.pop(tl, "#s27-c2", 8.0, { d:0.9, y:50 });
+        HF.pop(tl, "#s27-h2", 8.3, { d:0.6, y:16 });
+        HF.rise(tl, "#s27-s2", 8.9, { y:20, d:0.6 });
+        HF.rise(tl, "#s27-b1", 9.4, { y:24, d:0.6 });
+        HF.rise(tl, "#s27-b2", 9.7, { y:24, d:0.6 });
+        HF.rise(tl, "#s27-b3", 10.0, { y:24, d:0.6 });
+        HF.draw(tl, "#s27-l2", 10.4, 0.7);
+        HF.pop(tl, "#s27-t2", 10.6, { d:0.8, s:0.8 });
+        HF.rise(tl, "#s27-m2", 11.2, { y:20, d:0.6 });
+        HF.pop(tl, "#s27-p2", 11.7, { d:0.8, y:30 });
+        // conclusão
+        HF.draw(tl, "#s27-ap", 13.3, 1.0);
+        tl.fromTo("#s27-ah", { opacity:0 }, { opacity:1, duration:0.3 }, 14.1);
+        HF.rise(tl, "#s27-fin1", 13.9, { y:30, d:0.7 });
+        HF.rise(tl, "#s27-fin2", 15.0, { y:30, d:0.7 });
+        tl.to("#s27-p2", { scale:1.04, duration:0.5, ease:"power2.inOut", transformOrigin:"50% 50%" }, 15.0);
+        window.__timelines["s27"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+<template>
+<style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+#root{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#F4ECDC;overflow:hidden}
+#root .ph{position:absolute;left:60px;top:410px;width:600px;height:1298px;transform-origin:0 0}
+#root .ph .phone{left:0;top:0}
+#root .ph video{position:absolute;left:0;top:0;width:568px;height:1229px;object-fit:cover}
+#root .code{left:540px;top:410px;width:470px;height:230px;background:#FBF6EA;border:3px solid #9A7B2F;border-radius:26px;box-shadow:0 26px 44px -22px rgba(31,58,46,.55);position:absolute;text-align:center}
+#root .code .k{position:absolute;left:0;width:470px;top:22px;font:700 38px/1.05 "Source Sans 3",sans-serif;letter-spacing:.06em;color:#9A7B2F}
+#root .code .v{position:absolute;left:0;width:470px;top:110px;height:90px;font:700 64px/90px "Fraunces",serif;color:#1F3A2E;letter-spacing:.02em}
+#root .code .v span{position:absolute;left:0;width:470px}
+#root .strike{position:absolute;left:60px;top:44px;width:350px;height:6px;background:#A8461F;border-radius:3px}
+#root .cr{left:540px;top:750px;width:470px;height:330px;background:#FBF6EA;border:3px solid #CFC3A8;border-radius:26px;box-shadow:0 26px 44px -22px rgba(31,58,46,.5);position:absolute}
+#root .cr .t{position:absolute;left:28px;top:20px;font:700 46px/60px "Fraunces",serif;color:#1F3A2E}
+#root .cr .l{position:absolute;left:28px;top:90px;font:600 38px/44px "Source Sans 3",sans-serif;color:#4A5B4F}
+#root .cr .f{position:absolute;left:28px;top:138px;width:412px;height:84px;border:3px solid #CFC3A8;border-radius:16px;background:#fff;overflow:hidden}
+#root .cr .f span{position:absolute;left:18px;top:0;font:700 46px/78px "Fraunces",serif;color:#1F3A2E;white-space:nowrap}
+#root .cr .b{position:absolute;left:28px;top:240px;width:412px;height:68px;border-radius:34px;background:#A8461F;color:#FBF6EA;font:700 40px/68px "Source Sans 3",sans-serif;text-align:center}
+#root .cr .b.ok{background:#2F6B3F}
+#root .cr .b.pa{background:#8A5A00}
+#root .cr .b div{position:absolute;left:0;width:412px;top:0}
+#root .lockpill{position:absolute;left:540px;top:1110px;width:470px;height:92px;border-radius:46px;background:#1F3A2E;color:#FBF6EA;font:700 38px/92px "Source Sans 3",sans-serif;text-align:center;box-shadow:0 20px 36px -18px rgba(0,0,0,.5)}
+#root .lockpill svg{position:absolute;left:24px;top:22px}
+#root .lockpill span{position:absolute;left:78px;top:0}
+#root .sw{position:absolute;left:540px;top:1230px;width:470px;height:100px}
+#root .sw .lab{position:absolute;left:0;top:0;font:700 40px/100px "Source Sans 3",sans-serif;color:#1F3A2E}
+#root .sw .trk{position:absolute;left:350px;top:22px;width:110px;height:56px;border-radius:28px;background:#A8461F}
+#root .sw .knob{position:absolute;left:58px;top:5px;width:46px;height:46px;border-radius:23px;background:#FBF6EA}
+#root .chip{position:absolute;top:1370px;width:470px;height:120px;border-radius:34px;font:700 40px/1.1 "Source Sans 3",sans-serif;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 22px;box-sizing:border-box}
+#root .chip.a{left:60px;background:#FBF6EA;color:#1F3A2E;border:3px solid #9A7B2F;box-shadow:0 18px 34px -18px rgba(0,0,0,.5)}
+#root .chip.b{left:550px;background:#A8461F;color:#FBF6EA;box-shadow:0 18px 34px -18px rgba(0,0,0,.5)}
+#root .tick{position:absolute;left:560px;top:560px;width:260px;height:70px;border-radius:35px;background:#D2B568;color:#1F3A2E;font:700 40px/70px "Fraunces",serif;text-align:center;box-shadow:0 16px 28px -14px rgba(0,0,0,.5)}
+</style>
+<div id="root" data-composition-id="s19" data-width="1080" data-height="1920" data-start="0" data-duration="11.72">
+  <div class="abs kicker" id="s19-k" style="left:70px;top:236px">Painel administrativo</div>
+  <div class="abs serif" id="s19-h" style="left:70px;top:276px;font-size:112px;line-height:120px;color:#1F3A2E">Agências</div>
+  <svg class="abs" id="s19-orn" style="left:560px;top:300px" width="440" height="60" viewBox="0 0 440 60"><path id="s19-orp" d="M4 40 C90 40 120 12 200 30 S330 52 380 20" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round"/><path d="M380 20 c18 -14 36 -6 44 6 c-18 12 -36 8 -44 -6z" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linejoin="round"/></svg>
+
+  <div id="s19-ph" class="ph" style="perspective:1800px">
+    <div class="phone" id="s19-phone"><div class="screen">
+      <video id="s19-va" class="clip" src="assets/clips/a02.mp4" data-start="0.3" data-duration="6.1" data-media-start="6.5" muted playsinline></video>
+      <video id="s19-vb" class="clip" src="assets/clips/a02.mp4" data-start="6.4" data-duration="5.32" data-media-start="21.4" muted playsinline></video>
+    </div></div>
+  </div>
+
+  <div class="code" id="s19-code">
+    <div class="k">CÓDIGO DE CADASTRO</div>
+    <div class="v"><span id="s19-c1">8C2R-CMJ5</span><span id="s19-c2" style="opacity:0">NXRQ-QCE7</span><div class="strike" id="s19-st"></div></div>
+  </div>
+  <div class="tick" id="s19-tick" data-layout-allow-overlap data-layout-allow-occlusion>8C2R-CMJ5</div>
+  <svg class="abs" id="s19-arrow" style="left:540px;top:640px" width="470" height="110" viewBox="0 0 470 110"><path d="M235 6 L235 84" fill="none" stroke="#A8461F" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/><path d="M212 68 L235 100 L258 68" fill="none" stroke="#A8461F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <div class="cr" id="s19-cr">
+    <div class="t">Criadora</div>
+    <div class="l">Código da agência</div>
+    <div class="f"><span id="s19-typed">8C2R-CMJ5</span></div>
+    <div class="b" id="s19-btn"><div id="s19-b1">Cadastrar</div><div id="s19-b2" style="opacity:0">Cadastro aberto</div><div id="s19-b3" style="opacity:0">Cadastros pausados</div></div>
+  </div>
+  <div class="lockpill" id="s19-lock"><svg width="44" height="48" viewBox="0 0 44 48"><rect x="6" y="20" width="32" height="24" rx="5" fill="#D2B568"/><path d="M13 20 V14 a9 9 0 0 1 18 0 V20" fill="none" stroke="#D2B568" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="31" r="3.5" fill="#1F3A2E"/></svg><span>só quem tem o código</span></div>
+  <div class="sw" id="s19-sw"><div class="lab">Aceitar cadastros</div><div class="trk" id="s19-trk"><div class="knob" id="s19-knob"></div></div></div>
+
+  <div class="chip a" id="s19-chA"><svg width="40" height="40" viewBox="0 0 40 40"><rect x="9" y="8" width="7" height="24" rx="2" fill="#A8461F"/><rect x="24" y="8" width="7" height="24" rx="2" fill="#A8461F"/></svg><span>Pausar novos cadastros</span></div>
+  <div class="chip b" id="s19-chB"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M32 20 a12 12 0 1 1 -4 -9" fill="none" stroke="#FBF6EA" stroke-width="4" stroke-linecap="round"/><path d="M30 4 V12 H22" fill="none" stroke="#FBF6EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Gerar um código novo</span></div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#s19-ph",{opacity:0,x:-80,scale:.72},{opacity:1,x:0,scale:.72,duration:.9,ease:"power3.out"},0.3);
+tl.fromTo("#s19-phone",{rotateY:12},{rotateY:7,rotateX:2,duration:10.5,ease:"sine.inOut"},0.3);
+HF.rise(tl,"#s19-k",0.3,{y:30});
+HF.rise(tl,"#s19-h",0.45,{y:40,d:.8});
+HF.draw(tl,"#s19-orp",0.9,1.4);
+tl.fromTo("#s19-code",{opacity:0,y:50,scale:.9},{opacity:1,y:0,scale:1,duration:.8,ease:"back.out(1.2)"},3.0);
+tl.fromTo("#s19-tick",{opacity:0,y:0,scale:.8},{opacity:1,y:0,scale:1,duration:.4,ease:"power2.out"},4.1);
+tl.fromTo("#s19-arrow",{opacity:0,clipPath:"inset(0 0 100% 0)"},{opacity:1,clipPath:"inset(0 0 0% 0)",duration:.8,ease:"sine.inOut"},4.1);
+tl.fromTo("#s19-cr",{opacity:0,y:40},{opacity:1,y:0,duration:.7,ease:"power3.out"},4.0);
+tl.fromTo("#s19-tick",{y:0},{y:330,duration:.9,ease:"sine.inOut"},4.7);
+tl.to("#s19-tick",{opacity:0,duration:.3},5.45);
+tl.fromTo("#s19-typed",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:.7,ease:"steps(9)"},5.4);
+tl.fromTo("#s19-lock",{opacity:0,y:30,scale:.9},{opacity:1,y:0,scale:1,duration:.6,ease:"back.out(1.2)"},4.2);
+tl.to("#s19-b1",{opacity:0,duration:.2},6.2);
+tl.to("#s19-b2",{opacity:1,duration:.25},6.3);
+tl.set("#s19-btn",{className:"b ok"},6.3);
+HF.rise(tl,"#s19-sw",6.2,{y:30});
+HF.pop(tl,"#s19-chA",6.9);
+tl.to("#s19-knob",{x:-54,duration:.35,ease:"power2.inOut"},7.3);
+tl.to("#s19-trk",{backgroundColor:"#4A5B4F",duration:.35},7.3);
+tl.to("#s19-b2",{opacity:0,duration:.2},7.5);
+tl.set("#s19-btn",{className:"b pa"},7.5);
+tl.to("#s19-b3",{opacity:1,duration:.25},7.6);
+tl.to("#s19-cr",{opacity:.75,duration:.4},7.6);
+HF.pop(tl,"#s19-chB",8.5);
+tl.fromTo("#s19-st",{scaleX:0,transformOrigin:"0 50%"},{scaleX:1,duration:.5,ease:"power2.out"},8.8);
+tl.to("#s19-c1",{opacity:0,duration:.35},9.4);
+tl.to("#s19-st",{opacity:0,duration:.2},9.4);
+tl.fromTo("#s19-c2",{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:"power3.out"},9.5);
+tl.fromTo("#s19-code",{scale:1},{scale:1.05,duration:.35,yoyo:true,repeat:1,ease:"sine.inOut"},9.5);
+window.__timelines["s19"]=tl;
+</script>
+</div>
+</template>

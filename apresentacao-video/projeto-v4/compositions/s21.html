@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="UTF-8" /></head><body><template>
+<style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+#root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+#s21-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 560px 760px at 300px 900px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+#s21-kick { top:250px; font-size:40px; }
+#s21-pw { position:absolute; left:40px; top:360px; width:600px; height:1298px; transform-origin:0 0; perspective:1800px; }
+#s21-phone { left:0; top:0; transform-origin:50% 50%; }
+.s21-vw { position:absolute; left:0; top:0; width:568px; height:1266px; }
+.s21-row { position:absolute; left:590px; width:420px; height:180px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:28px; padding:0 24px; display:flex; align-items:center; gap:22px; box-shadow:0 26px 44px -22px rgba(31,58,46,.5); }
+.s21-lamp { position:relative; flex:none; width:64px; height:64px; }
+.s21-d { position:absolute; left:16px; top:16px; width:32px; height:32px; border-radius:50%; background:var(--ok); }
+.s21-halo { position:absolute; left:0; top:0; width:64px; height:64px; border-radius:50%; background:rgba(47,107,63,.28); }
+.s21-tx { display:flex; flex-direction:column; gap:10px; font-family:"Source Sans 3",sans-serif; }
+.s21-tx b { font-size:44px; color:var(--forest); line-height:1.05; }
+.s21-ok { font-size:40px; font-weight:700; color:var(--ok); background:var(--sage); border-radius:22px; padding:2px 18px; align-self:flex-start; }
+#s21-cap { position:absolute; left:590px; top:1110px; width:420px; font-family:"Fraunces",serif; font-weight:700; font-size:50px; line-height:1.1; color:var(--forest); }
+#s21-ex { position:absolute; left:590px; top:1250px; width:420px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:38px; color:var(--muted); }
+#s21-lines { left:0; top:0; }
+</style>
+<div id="root" data-composition-id="s21" data-width="1080" data-height="1920">
+<div id="s21-glow" class="abs" data-layout-allow-occlusion></div>
+<div id="s21-kick" class="center kicker">Sessões ativas</div>
+<svg id="s21-lines" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"><path id="s21-orn" d="M70 1560 H420 M660 1560 H1010 M470 1565 C 510 1520, 570 1520, 610 1565"/></svg>
+<div id="s21-pw"><div id="s21-phone" class="phone"><div class="screen"><div class="s21-vw"><video id="s21-v" class="clip" src="assets/clips/a04.mp4" data-start="0" data-duration="5.825" data-media-start="1.2" muted playsinline></video></div></div></div></div>
+<div id="s21-r1" class="s21-row" style="top:430px"><div class="s21-lamp"><span id="s21-h1" class="s21-halo"></span><span class="s21-d"></span></div><div class="s21-tx"><b>Live 1 · no ar</b><span class="s21-ok" id="s21-ok1">conexão ok</span></div></div>
+<div id="s21-r2" class="s21-row" style="top:650px"><div class="s21-lamp"><span id="s21-h2" class="s21-halo"></span><span class="s21-d"></span></div><div class="s21-tx"><b>Live 2 · no ar</b><span class="s21-ok" id="s21-ok2">conexão ok</span></div></div>
+<div id="s21-r3" class="s21-row" style="top:870px"><div class="s21-lamp"><span id="s21-h3" class="s21-halo"></span><span class="s21-d"></span></div><div class="s21-tx"><b>Live 3 · no ar</b><span class="s21-ok" id="s21-ok3">conexão ok</span></div></div>
+<div id="s21-cap">lives moderadas agora</div>
+<div id="s21-ex">exemplo ilustrativo</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+HF.draw(tl, "#s21-orn", 0.3, 1.8);
+tl.fromTo("#s21-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+HF.rise(tl, "#s21-kick", 0.3, { y: 30, d: 0.9 });
+tl.fromTo("#s21-pw", { opacity: 0, y: 90, scale: 0.78 }, { opacity: 1, y: 0, scale: 0.8, duration: 1.2, ease: "power3.out" }, 0.3);
+tl.fromTo("#s21-phone", { rotateY: 14 }, { rotateY: 7, duration: 1.4, ease: "power3.out" }, 0.3);
+tl.to("#s21-pw", { scale: 0.83, duration: 4.5, ease: "sine.inOut" }, 1.0);
+[1,2,3].forEach((i)=>{
+  const t = 1.9 + (i-1)*0.5;
+  HF.pop(tl, "#s21-r"+i, t, { d: 0.7, y: 30 });
+  tl.fromTo("#s21-h"+i, { scale: 1, opacity: 0.9 }, { scale: 1.5, opacity: 0, duration: 0.9, ease: "power1.out", repeat: 3, transformOrigin: "50% 50%" }, t + 0.4);
+  tl.fromTo("#s21-ok"+i, { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.5, ease: "power2.out" }, 4.1 + (i-1)*0.3);
+});
+HF.rise(tl, "#s21-cap", 2.0, { y: 24, d: 0.7 });
+HF.rise(tl, "#s21-ex", 2.6, { y: 16, d: 0.6 });
+window.__timelines["s21"] = tl;
+</script>
+</template></body></html>

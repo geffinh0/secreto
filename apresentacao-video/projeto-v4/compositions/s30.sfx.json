@@ -1,0 +1,1 @@
+[{"t":0.35,"type":"swoosh","gain":0.25},{"t":0.85,"type":"click","gain":0.3},{"t":1.1,"type":"tick","gain":0.25},{"t":1.35,"type":"whoosh","gain":0.25},{"t":2.0,"type":"pop","gain":0.2},{"t":2.45,"type":"pop","gain":0.2},{"t":2.85,"type":"tick","gain":0.2},{"t":3.35,"type":"tick","gain":0.2},{"t":3.85,"type":"tick","gain":0.2},{"t":4.3,"type":"chime","gain":0.2}]

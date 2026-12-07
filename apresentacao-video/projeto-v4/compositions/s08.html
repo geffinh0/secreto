@@ -1,0 +1,89 @@
+<template>
+  <style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+    #root { position: absolute; inset: 0; background: var(--sage); overflow: hidden; }
+    #s08-kick { top: 252px; }
+    #s08-head { top: 296px; font-size: 112px; color: var(--forest); line-height: 1.1; }
+    .s08-card { z-index: 1; position: absolute; left: 70px; width: 620px; box-sizing: border-box; background: var(--paper2); border: 3px solid var(--rule); border-radius: 30px; padding: 26px 30px 26px 44px; box-shadow: 0 30px 50px -26px rgba(31,58,46,.55); overflow: hidden; }
+    .s08-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: var(--goldL); }
+    .s08-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+    .s08-t { font-family: "Fraunces", serif; font-weight: 700; font-size: 50px; line-height: 58px; color: var(--forest); width: 380px; }
+    .s08-cap { font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 44px; line-height: 54px; color: var(--muted); margin-top: 8px; }
+    .s08-sw { position: relative; flex: none; width: 112px; height: 62px; border-radius: 31px; background: #A8461F; margin-top: 4px; }
+    .s08-kn { position: absolute; left: 6px; top: 6px; width: 50px; height: 50px; border-radius: 25px; background: var(--paper2); box-shadow: 0 4px 8px rgba(0,0,0,.3); }
+    #s08-A { top: 450px; height: 300px; width: 440px; } #s08-A .s08-t { width: 230px; font-size: 46px; } #s08-B { z-index: 5; top: 790px; height: 350px; }
+    #s08-pw { position: absolute; z-index: 3; left: 470px; top: 360px; width: 600px; height: 1298px; perspective: 1800px; }
+    #s08-pw .phone { left: 0; top: 0; }
+    #s08-fox { left: 90px; top: 1200px; width: 200px; }
+    #s08-obs { z-index: 6; left: 300px; top: 1290px; }
+    #s08-strip { z-index: 6; position: absolute; left: 70px; top: 1210px; width: 620px; height: 270px; }
+    .s08-live { position: absolute; top: 120px; width: 150px; height: 70px; border-radius: 35px; background: var(--paper2); border: 3px solid var(--gold); font-family: "Source Sans 3", sans-serif; font-weight: 700; font-size: 38px; line-height: 64px; text-align: center; color: var(--forest); }
+    .s08-ban { position: absolute; top: 40px; width: 60px; height: 60px; border-radius: 30px; background: var(--terra); }
+    #s08-far { left: 70px; top: 1210px; font-size: 40px; height: 80px; }
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <svg class="abs" data-layout-allow-overflow style="left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round">
+      <path id="s08-v1" d="M1090 1500 C 980 1380, 1050 1200, 990 1060 S 1050 800, 960 640" opacity=".5" />
+      <path id="s08-l1" d="M990 1060 c-46 -8 -70 -40 -64 -78 c44 8 70 38 64 78z" fill="#D2B568" stroke="none" opacity=".75" />
+    </svg>
+    <div id="s08-kick" class="center kicker">Opções do robô</div>
+    <div id="s08-head" class="center serif">Ela decide.</div>
+
+    <div id="s08-pw" data-layout-allow-overflow style="opacity:0"><div class="phone" id="s08-phone" data-layout-allow-overflow data-layout-allow-occlusion><div class="screen">
+      <video id="s08-vid" class="clip" src="assets/clips/k05.mp4" data-start="1.8" data-duration="7.0" data-media-start="0" muted playsinline></video>
+    </div></div></div>
+
+    <div id="s08-A" data-layout-allow-occlusion class="s08-card" style="opacity:0">
+      <div class="s08-top"><div class="s08-t" data-layout-allow-occlusion>Moderação automática</div><div class="s08-sw" id="s08-swA"><div class="s08-kn" id="s08-knA" style="left:50px"></div></div></div>
+      <div class="s08-cap" id="s08-capA" data-layout-allow-occlusion>Ligada, o robô age.</div>
+    </div>
+    <div id="s08-B" class="s08-card" style="opacity:0">
+      <div class="s08-top"><div class="s08-t" data-layout-allow-occlusion>Banimento permanente</div><div class="s08-sw" id="s08-swB" style="background:#8E9A8D"><div class="s08-kn" id="s08-knB"></div></div></div>
+      <div class="s08-cap" data-layout-allow-occlusion>Remove o usuário de forma permanente, e não só nesta live.</div>
+    </div>
+
+    <img id="s08-fox" class="abs" src="assets/fox_head_calm.webp" alt="" style="opacity:0" />
+    <div id="s08-obs" class="label-tag" style="opacity:0">só observando</div>
+
+    <div id="s08-strip" style="opacity:0">
+      <div class="s08-ban" id="s08-bn1" style="left:45px"></div><div class="s08-ban" id="s08-bn2" style="left:215px"></div><div class="s08-ban" id="s08-bn3" style="left:385px"></div>
+      <div class="s08-live" style="left:0">live 1</div><div class="s08-live" style="left:170px">live 2</div><div class="s08-live" style="left:340px">live 3</div>
+    </div>
+    <div id="s08-far" class="pill gold" style="opacity:0;top:1400px">vale além da live</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    HF.draw(tl, "#s08-v1", 0.3, 3.0);
+    tl.fromTo("#s08-l1", { opacity: 0, scale: 0.4, transformOrigin: "50% 100%" }, { opacity: 0.75, scale: 1, duration: 0.8, ease: "back.out(1.4)" }, 2.6);
+    HF.rise(tl, "#s08-kick", 0.3, { y: 24, d: 0.8 });
+    HF.rise(tl, "#s08-head", 0.4, { y: 50, d: 1.0 });
+    // card A (Pode desligar a moderação automática ~1.9-3.4)
+    HF.pop(tl, "#s08-A", 1.7, { d: 0.9, y: 50 });
+    tl.fromTo("#s08-pw", { opacity: 0, x: 500 }, { opacity: 1, x: 0, duration: 1.2, ease: "power3.out" }, 1.8);
+    tl.fromTo("#s08-phone", { scale: 0.88, rotateY: -22, rotateX: 3, transformOrigin: "50% 50%" }, { scale: 0.88, rotateY: -10, rotateX: 3, duration: 1.3, ease: "power3.out", transformOrigin: "50% 50%" }, 1.8);
+    // A desliga
+    tl.to("#s08-knA", { x: -44, duration: 0.7, ease: "back.out(2.0)" }, 3.0);
+    tl.to("#s08-swA", { backgroundColor: "#8E9A8D", duration: 0.5, ease: "power1.inOut" }, 3.0);
+    tl.to("#s08-A", { borderColor: "#9A7B2F", duration: 0.5 }, 3.0);
+    tl.fromTo("#s08-A", { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.03, duration: 0.5, ease: "sine.out", yoyo: true, repeat: 1 }, 2.9);
+    tl.set("#s08-capA", { textContent: "Desligada: só observa." }, 3.3);
+    // raposa só observando (3.7-5.2)
+    tl.fromTo("#s08-fox", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 3.5);
+    HF.pop(tl, "#s08-obs", 4.1, { d: 0.7, y: 20 });
+    tl.to("#s08-fox", { y: -10, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 4.4);
+    tl.to(["#s08-fox", "#s08-obs"], { opacity: 0, duration: 0.5 }, 5.5);
+    tl.to("#s08-A", { opacity: 0.5, duration: 0.8 }, 5.3);
+    // card B (ligar banimento permanente 5.4-7)
+    HF.pop(tl, "#s08-B", 5.1, { d: 0.9, y: 50 });
+    tl.fromTo("#s08-B", { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.035, duration: 0.7, ease: "sine.out" }, 5.4);
+    tl.to("#s08-B", { borderColor: "#A8461F", duration: 0.5 }, 6.0);
+    tl.to("#s08-knB", { x: 44, duration: 0.7, ease: "back.out(2.0)" }, 5.9);
+    tl.to("#s08-swB", { backgroundColor: "#A8461F", duration: 0.5, ease: "power1.inOut" }, 6.0);
+    // além da live (7.1-8.7)
+    tl.fromTo("#s08-strip", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: "power3.out" }, 6.9);
+    tl.fromTo(["#s08-bn1", "#s08-bn2", "#s08-bn3"], { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(2)", stagger: 0.4 }, 7.2);
+    HF.pop(tl, "#s08-far", 7.6, { d: 0.6, y: 20 });
+    window.__timelines["s08"] = tl;
+  </script>
+</template>

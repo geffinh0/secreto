@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s24-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 560px 760px at 300px 950px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s24-title { top:240px; font-size:104px; line-height:1.05; color:var(--forest); }
+        #s24-pw { position:absolute; left:40px; top:360px; width:600px; height:1298px; transform-origin:0 0; perspective:1800px; }
+        #s24-phone { left:0; top:0; transform-origin:50% 50%; }
+        .s24-vw { position:absolute; left:0; top:0; width:568px; height:1266px; }
+        .s24-vw video { height:1266px !important; }
+        .s24-c { position:absolute; left:570px; width:450px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:28px; padding:18px 24px; box-shadow:0 26px 44px -22px rgba(31,58,46,.5); font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:42px; color:var(--forest); line-height:1.12; }
+        .s24-n { display:inline-flex; width:56px; height:56px; border-radius:28px; background:var(--terra); color:var(--paper2); align-items:center; justify-content:center; font-family:"Fraunces",serif; font-size:36px; margin-right:14px; vertical-align:middle; }
+        #s24-c1 { top:400px; } #s24-c2 { top:560px; } #s24-c3 { top:850px; height:250px; } #s24-c4 { top:1125px; height:280px; background:var(--forest); border-color:var(--forest2); color:var(--paper2); }
+        #s24-mono { margin-top:12px; font-family:"Courier New",monospace; font-weight:700; font-size:31px; line-height:1.25; color:var(--forest2); background:var(--sage); border-radius:14px; padding:12px 14px; word-break:break-all; }
+        #s24-radar { position:absolute; right:22px; top:62px; width:150px; height:150px; }
+        #s24-c3 .tx { width:250px; }
+        #s24-c4 .big { font-family:"Fraunces",serif; font-weight:700; font-size:150px; line-height:1; color:var(--goldL); }
+        #s24-c4 .lb { font-size:44px; margin-top:4px; }
+        #s24-ok { position:absolute; right:30px; top:70px; width:80px; height:80px; }
+        #s24-bar { position:absolute; left:70px; top:1470px; width:940px; height:104px; border-radius:52px; background:var(--forest); color:var(--paper2); display:flex; align-items:center; justify-content:center; gap:22px; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:46px; }
+        #s24-lines { left:0; top:0; }
+      </style>
+      <div id="root" data-composition-id="s24" data-width="1080" data-height="1920">
+        <div id="s24-glow" class="abs" data-layout-allow-occlusion></div>
+        <div id="s24-title" class="center serif">Mais criadoras?</div>
+        <svg id="s24-lines" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round">
+          <path id="s24-orn" d="M70 1600 H420 M660 1600 H1010 M470 1605 C 510 1560, 570 1560, 610 1605"/>
+        </svg>
+        <div id="s24-pw">
+          <div id="s24-phone" class="phone">
+            <div class="screen">
+              <div class="s24-vw" id="s24-wa"><video id="s24-va" class="clip" src="assets/clips/a05.mp4" data-start="0" data-duration="5.4" data-media-start="5.0" muted playsinline></video></div>
+              <div class="s24-vw" id="s24-wb"><video id="s24-vb" class="clip" src="assets/clips/a05.mp4" data-start="5.3" data-duration="1.7" data-media-start="12.0" muted playsinline></video></div>
+              <div class="s24-vw" id="s24-wc"><video id="s24-vc" class="clip" src="assets/clips/a05.mp4" data-start="6.9" data-duration="4.84" data-media-start="16.0" muted playsinline></video></div>
+            </div>
+          </div>
+        </div>
+        <div id="s24-c1" class="s24-c"><span class="s24-n">1</span>Contratar mais um IP fixo</div>
+        <div id="s24-c2" class="s24-c"><span class="s24-n">2</span>Colar o endereço
+          <div id="s24-mono">socks5h://usuario:senha@host:porta</div></div>
+        <div id="s24-c3" class="s24-c"><span class="s24-n">3</span><span class="tx">O sistema testa a conexão</span>
+          <svg id="s24-radar" viewBox="0 0 150 150" fill="none">
+            <circle cx="75" cy="75" r="68" stroke="#9A7B2F" stroke-width="4"/><circle cx="75" cy="75" r="40" stroke="#CFC3A8" stroke-width="3"/>
+            <circle id="s24-p1" cx="75" cy="75" r="30" stroke="#A8461F" stroke-width="4"/>
+            <g id="s24-sweep"><path d="M75 75 L75 10" stroke="#A8461F" stroke-width="5" stroke-linecap="round"/><path d="M75 75 L75 10 A65 65 0 0 1 125 33 Z" fill="#A8461F" opacity=".22"/></g>
+            <circle cx="75" cy="75" r="7" fill="#A8461F"/>
+          </svg>
+          <svg id="s24-ok" viewBox="0 0 80 80" fill="none" opacity="0"><circle cx="40" cy="40" r="36" fill="#2F6B3F"/><path id="s24-okp" d="M22 41 L35 54 L58 27" stroke="#FBF6EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div id="s24-c4" class="s24-c"><span class="s24-n" style="background:var(--goldL);color:var(--forest)">4</span>Funcionou?
+          <div class="big"><span id="s24-num">+0</span> <span style="font-size:60px">vagas</span></div><div class="lb">na hora</div></div>
+        <div id="s24-bar">
+          <svg width="68" height="68" viewBox="0 0 68 68" fill="none" stroke="#D2B568" stroke-width="5" stroke-linecap="round"><circle cx="34" cy="34" r="29"/><path d="M34 16 V34 L46 40"/></svg>
+          <span>sem reiniciar nada</span>
+        </div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        HF.draw(tl, "#s24-orn", 0.3, 1.8);
+        tl.fromTo("#s24-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+        HF.rise(tl, "#s24-title", 0.3, { y: 30, d: 0.9 });
+        tl.fromTo("#s24-pw", { opacity: 0, y: 90, scale: 0.78 }, { opacity: 1, y: 0, scale: 0.8, duration: 1.2, ease: "power3.out" }, 0.3);
+        tl.fromTo("#s24-phone", { rotateY: 14 }, { rotateY: 7, duration: 1.4, ease: "power3.out" }, 0.3);
+        tl.to("#s24-pw", { scale: 0.83, duration: 10, ease: "sine.inOut" }, 1.6);
+        tl.fromTo("#s24-wb", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 5.3);
+        tl.fromTo("#s24-wc", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 6.9);
+        HF.pop(tl, "#s24-c1", 2.5, { d: 0.7, y: 30 });
+        HF.pop(tl, "#s24-c2", 3.4, { d: 0.7, y: 30 });
+        HF.pop(tl, "#s24-c3", 5.2, { d: 0.7, y: 30 });
+        tl.fromTo("#s24-sweep", { rotation: 0, svgOrigin: "75 75" }, { rotation: 720, svgOrigin: "75 75", duration: 2.4, ease: "none" }, 5.5);
+        tl.fromTo("#s24-p1", { attr: { r: 20 }, opacity: 0.9 }, { attr: { r: 66 }, opacity: 0, duration: 1.2, ease: "power1.out" }, 5.6);
+        tl.fromTo("#s24-p1", { attr: { r: 20 }, opacity: 0.9 }, { attr: { r: 66 }, opacity: 0, duration: 1.2, ease: "power1.out" }, 6.8);
+        tl.to("#s24-radar", { opacity: 0, duration: 0.3 }, 7.9);
+        tl.fromTo("#s24-ok", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 7.9);
+        HF.pop(tl, "#s24-c4", 7.9, { d: 0.7, y: 30 });
+        const o = { v: 0 };
+        tl.to(o, { v: 7, duration: 1.0, ease: "power2.out", onUpdate: () => { document.getElementById("s24-num").textContent = "+" + Math.round(o.v); } }, 8.3);
+        HF.pop(tl, "#s24-bar", 10.0, { d: 0.7, y: 30 });
+        window.__timelines["s24"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

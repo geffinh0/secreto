@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s26-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 700px 600px at 540px 640px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s26-kick { top:250px; font-size:38px; opacity:0; }
+        #s26-main { position:absolute; left:90px; top:330px; width:900px; height:620px; box-sizing:border-box; border-radius:40px; background:var(--paper2); border:4px solid var(--gold); box-shadow:0 40px 60px -30px rgba(31,58,46,.55); }
+        #s26-main:before { content:""; position:absolute; inset:14px; border:2px solid var(--goldL); border-radius:28px; }
+        #s26-ttl { position:absolute; left:0; width:900px; top:56px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:84px; color:var(--forest); line-height:1; }
+        #s26-price { position:absolute; left:0; width:900px; top:190px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:168px; color:var(--terra); line-height:1; letter-spacing:-0.02em; }
+        #s26-per { position:absolute; left:0; width:900px; top:395px; text-align:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:60px; color:var(--forest); }
+        #s26-per b { color:var(--terra); }
+        #s26-vine { position:absolute; left:130px; top:480px; width:640px; height:40px; }
+        #s26-st { left:auto; right:50px; top:520px; font-size:42px; color:var(--gold); border-width:6px; padding:2px 22px; }
+        #s26-row { position:absolute; left:90px; top:1020px; width:900px; height:200px; }
+        .s26-c { position:absolute; top:0; width:100px; height:130px; }
+        .s26-h { position:absolute; left:20px; top:0; width:60px; height:60px; border-radius:30px; background:var(--forest); }
+        .s26-b { position:absolute; left:0; top:68px; width:100px; height:62px; border-radius:50px 50px 14px 14px; background:var(--forest2); }
+        .s26-c:nth-child(even) .s26-h { background:var(--terra); } .s26-c:nth-child(even) .s26-b { background:var(--terra2); }
+        #s26-brace { position:absolute; left:0; top:142px; width:900px; height:50px; }
+        #s26-div { position:absolute; left:90px; top:1215px; width:900px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:56px; color:var(--forest); }
+        #s26-div b { color:var(--terra); }
+        #s26-app { position:absolute; left:90px; top:1300px; width:900px; height:200px; border-radius:30px; overflow:hidden; background:var(--sage); border:3px solid var(--rule); box-shadow:0 30px 50px -26px rgba(31,58,46,.5); }
+        #s26-vid { position:absolute; left:0; top:-1304px; width:900px; height:1947px; }
+      </style>
+      <div id="root" data-composition-id="s26" data-width="1080" data-height="1920">
+        <div id="s26-glow" class="abs"></div>
+        <div id="s26-kick" class="center kicker">Custos · parte 2</div>
+        <div id="s26-main">
+          <div id="s26-ttl">IP fixo brasileiro</div>
+          <div id="s26-price">R$ 20–35</div>
+          <div id="s26-per">por mês, <b>por IP</b></div>
+          <svg id="s26-vine" viewBox="0 0 640 40"><path id="s26-vp" d="M10 20 C110 4 210 36 320 20 C430 4 530 36 630 20" fill="none" stroke="#D2B568" stroke-width="3" stroke-linecap="round"/></svg>
+          <div id="s26-st" class="stamp">estimativa</div>
+        </div>
+        <div id="s26-row">
+          <div class="s26-c" style="left:0"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <div class="s26-c" style="left:133px"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <div class="s26-c" style="left:267px"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <div class="s26-c" style="left:400px"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <div class="s26-c" style="left:533px"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <div class="s26-c" style="left:667px"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <div class="s26-c" style="left:800px"><div class="s26-h"></div><div class="s26-b"></div></div>
+          <svg id="s26-brace" viewBox="0 0 900 50"><path id="s26-bp" d="M50 6 C50 40 450 14 450 44 C450 14 850 40 850 6" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+        <div id="s26-div">cada IP atende <b>7 criadoras</b></div>
+        <div id="s26-app">
+          <video id="s26-vid" data-layout-allow-overflow class="clip" src="assets/clips/a05.mp4" data-start="4.9" data-duration="3.3" data-media-start="1.5" muted playsinline></video>
+        </div>
+      </div>
+      <script>
+        window.__timelines = window.__timelines || {};
+        const tl = gsap.timeline({ paused:true });
+        tl.to("#s26-kick", { opacity:1, duration:0.6 }, 0.3);
+        HF.pop(tl, "#s26-main", 0.4, { d:0.9, y:50 });
+        HF.pop(tl, "#s26-ttl", 0.7, { d:0.7, y:20 });
+        HF.pop(tl, "#s26-price", 1.7, { d:0.9, s:0.8 });
+        HF.draw(tl, "#s26-vp", 2.3, 1.4);
+        HF.rise(tl, "#s26-per", 4.2, { y:30, d:0.7 });
+        tl.fromTo("#s26-st", { opacity:0, scale:1.8, rotation:-14 }, { opacity:0.92, scale:1, rotation:-8, duration:0.5, ease:"back.out(1.4)" }, 3.5);
+        tl.fromTo(".s26-c", { opacity:0, y:50, scale:0.7 }, { opacity:1, y:0, scale:1, duration:0.55, ease:"back.out(1.4)", stagger:0.2, transformOrigin:"50% 100%" }, 5.5);
+        HF.draw(tl, "#s26-bp", 6.9, 0.7);
+        HF.rise(tl, "#s26-div", 6.6, { y:30, d:0.7 });
+        HF.rise(tl, "#s26-app", 5.0, { y:60, d:0.9 });
+        window.__timelines["s26"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

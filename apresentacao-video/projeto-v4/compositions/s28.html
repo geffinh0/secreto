@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-SemiBold.ttf');font-weight:600}@font-face{font-family:'Fraunces';src:url('assets/Fraunces72ptSoft-Bold.ttf');font-weight:700}@font-face{font-family:'Source Sans 3';src:url('assets/SourceSans3VF-Upright.ttf');font-weight:200 900}
+
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s28-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 760px 700px at 540px 900px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s28-kick { top:250px; font-size:38px; opacity:0; }
+        #s28-t1 { position:absolute; left:90px; width:900px; top:330px; text-align:center; font-family:"Fraunces",serif; font-weight:700; font-size:112px; line-height:1.02; color:var(--forest); }
+        #s28-t1 b { color:var(--terra); font-weight:700; }
+        #s28-t2 { position:absolute; left:90px; width:600px; top:330px; font-family:"Fraunces",serif; font-weight:700; font-size:104px; line-height:1.02; color:var(--forest); opacity:0; }
+        #s28-t2 b { color:var(--terra); font-weight:700; }
+        #s28-fox { position:absolute; left:290px; top:760px; width:340px; height:495px; }
+        #s28-seal { position:absolute; left:0; top:0; width:300px; height:300px; filter:drop-shadow(0 22px 22px rgba(31,58,46,.35)); }
+        #s28-sealw { position:absolute; left:0; top:0; width:300px; height:300px; }
+        #s28-card { position:absolute; left:90px; top:560px; width:900px; height:900px; box-sizing:border-box; border-radius:40px; background:var(--paper2); border:4px solid var(--gold); box-shadow:0 40px 60px -30px rgba(31,58,46,.55); opacity:0; }
+        #s28-card:before { content:""; position:absolute; inset:12px; border:2px solid var(--goldL); border-radius:28px; }
+        .s28-r { position:absolute; left:40px; width:816px; height:120px; opacity:0; }
+        .s28-r:after { content:""; position:absolute; left:100px; right:0; bottom:-10px; height:2px; background:var(--rule); }
+        .s28-n { position:absolute; left:0; top:22px; width:76px; height:76px; border-radius:38px; background:var(--forest); color:var(--paper2); font-family:"Fraunces",serif; font-weight:700; font-size:44px; line-height:76px; text-align:center; }
+        .s28-t { position:absolute; left:100px; top:0; width:660px; height:120px; display:flex; align-items:center; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:46px; color:var(--forest); line-height:1.05; white-space:nowrap; }
+        .s28-bx { position:absolute; right:6px; top:20px; width:80px; height:80px; box-sizing:border-box; border:5px solid var(--gold); border-radius:18px; background:var(--paper); }
+        .s28-ck { position:absolute; right:6px; top:20px; width:80px; height:80px; overflow:visible; }
+      </style>
+      <div id="root" data-composition-id="s28" data-width="1080" data-height="1920">
+        <div id="s28-glow" class="abs"></div>
+        <div id="s28-kick" class="center kicker">Suporte na instalação</div>
+        <div id="s28-t1">Você não fica <b>sem apoio</b></div>
+        <div id="s28-t2">A gente <b>faz junto</b></div>
+        <img id="s28-fox" src="assets/fox_head_calm.webp" />
+        <div id="s28-card"><div class="s28-r" id="s28-r0" style="top:30px"><div class="s28-n">1</div><div class="s28-t">preparo o servidor</div><div class="s28-bx"></div><svg class="s28-ck" viewBox="0 0 80 80"><path id="s28-cp0" d="M14 42 L33 60 L66 18" fill="none" stroke="#A8461F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="s28-r" id="s28-r1" style="top:170px"><div class="s28-n">2</div><div class="s28-t">ligo o domínio</div><div class="s28-bx"></div><svg class="s28-ck" viewBox="0 0 80 80"><path id="s28-cp1" d="M14 42 L33 60 L66 18" fill="none" stroke="#A8461F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="s28-r" id="s28-r2" style="top:310px"><div class="s28-n">3</div><div class="s28-t">adiciono o IP</div><div class="s28-bx"></div><svg class="s28-ck" viewBox="0 0 80 80"><path id="s28-cp2" d="M14 42 L33 60 L66 18" fill="none" stroke="#A8461F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="s28-r" id="s28-r3" style="top:450px"><div class="s28-n">4</div><div class="s28-t">crio a agência</div><div class="s28-bx"></div><svg class="s28-ck" viewBox="0 0 80 80"><path id="s28-cp3" d="M14 42 L33 60 L66 18" fill="none" stroke="#A8461F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="s28-r" id="s28-r4" style="top:590px"><div class="s28-n">5</div><div class="s28-t">cadastro uma conta de teste</div><div class="s28-bx"></div><svg class="s28-ck" viewBox="0 0 80 80"><path id="s28-cp4" d="M14 42 L33 60 L66 18" fill="none" stroke="#A8461F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="s28-r" id="s28-r5" style="top:730px"><div class="s28-n">6</div><div class="s28-t">agendo o backup</div><div class="s28-bx"></div><svg class="s28-ck" viewBox="0 0 80 80"><path id="s28-cp5" d="M14 42 L33 60 L66 18" fill="none" stroke="#A8461F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div id="s28-sealw"><svg id="s28-seal" viewBox="0 0 300 300">
+          <circle cx="150" cy="150" r="140" fill="#D2B568" stroke="#9A7B2F" stroke-width="6" stroke-dasharray="16 7"/>
+          <circle cx="150" cy="150" r="124" fill="#E4C97F" stroke="#9A7B2F" stroke-width="3"/>
+          <circle cx="150" cy="150" r="66" fill="none" stroke="#9A7B2F" stroke-width="3"/>
+          <path id="s28-arc" d="M150 150 m-96 0 a96 96 0 1 1 192 0 a96 96 0 1 1 -192 0" fill="none"/>
+          <text font-family="Source Sans 3" font-weight="700" font-size="30" fill="#1F3A2E" letter-spacing="1"><textPath href="#s28-arc" startOffset="0" textLength="590" lengthAdjust="spacing">SUPORTE NA INSTALAÇÃO ✦</textPath></text>
+          <path d="M150 188 C124 170 124 128 150 108 C176 128 176 170 150 188 Z M150 188 L150 120" fill="#A8461F" stroke="#8F3A18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg></div>
+      </div>
+      <script>
+        window.__timelines = window.__timelines || {};
+        const tl = gsap.timeline({ paused:true });
+        tl.to("#s28-kick", { opacity:1, duration:0.6 }, 0.3);
+        HF.rise(tl, "#s28-t1", 0.5, { y:40, d:0.9 });
+        HF.pop(tl, "#s28-fox", 0.9, { d:1.0, y:40 });
+        tl.set("#s28-sealw", { x:620, y:1040, scale:1.0, transformOrigin:"50% 50%" });
+        tl.fromTo("#s28-sealw", { opacity:0, scale:1.9, rotation:-14 }, { opacity:1, scale:1.0, rotation:-8, duration:0.7, ease:"back.out(1.4)" }, 2.1);
+        tl.to("#s28-fox", { y:-12, duration:1.2, ease:"sine.inOut" }, 2.9);
+        /* fase 2 */
+        tl.to("#s28-t1", { opacity:0, y:-30, duration:0.5, ease:"power2.in" }, 3.9);
+        tl.to("#s28-fox", { opacity:0, scale:0.9, duration:0.6, ease:"power2.in" }, 4.0);
+        tl.to("#s28-sealw", { x:720, y:290, scale:0.85, rotation:-6, duration:1.1, ease:"power3.inOut" }, 4.1);
+        HF.rise(tl, "#s28-t2", 4.35, { y:40, d:0.8 });
+        tl.to("#s28-card", { opacity:1, duration:0.7, ease:"power2.out" }, 4.4);
+        tl.fromTo("#s28-r0", { opacity:0, x:-40 }, { opacity:1, x:0, duration:0.6, ease:"power3.out" }, 5.00);
+tl.fromTo("#s28-r1", { opacity:0, x:-40 }, { opacity:1, x:0, duration:0.6, ease:"power3.out" }, 5.15);
+tl.fromTo("#s28-r2", { opacity:0, x:-40 }, { opacity:1, x:0, duration:0.6, ease:"power3.out" }, 5.30);
+tl.fromTo("#s28-r3", { opacity:0, x:-40 }, { opacity:1, x:0, duration:0.6, ease:"power3.out" }, 5.45);
+tl.fromTo("#s28-r4", { opacity:0, x:-40 }, { opacity:1, x:0, duration:0.6, ease:"power3.out" }, 5.60);
+tl.fromTo("#s28-r5", { opacity:0, x:-40 }, { opacity:1, x:0, duration:0.6, ease:"power3.out" }, 5.75);
+        HF.draw(tl, "#s28-cp0", 5.95, 0.45, "power2.out");
+HF.draw(tl, "#s28-cp1", 7.2, 0.45, "power2.out");
+HF.draw(tl, "#s28-cp2", 8.6, 0.45, "power2.out");
+HF.draw(tl, "#s28-cp3", 9.5, 0.45, "power2.out");
+HF.draw(tl, "#s28-cp4", 11.0, 0.45, "power2.out");
+HF.draw(tl, "#s28-cp5", 12.3, 0.45, "power2.out");
+        tl.to("#s28-r0 .s28-t", { color:"#4A5B4F", duration:0.4 }, 5.95);
+tl.to("#s28-r1 .s28-t", { color:"#4A5B4F", duration:0.4 }, 7.2);
+tl.to("#s28-r2 .s28-t", { color:"#4A5B4F", duration:0.4 }, 8.6);
+tl.to("#s28-r3 .s28-t", { color:"#4A5B4F", duration:0.4 }, 9.5);
+tl.to("#s28-r4 .s28-t", { color:"#4A5B4F", duration:0.4 }, 11.0);
+tl.to("#s28-r5 .s28-t", { color:"#4A5B4F", duration:0.4 }, 12.3);
+        tl.fromTo("#s28-sealw", { scale:0.85 }, { scale:0.95, duration:0.35, ease:"power2.out", yoyo:true, repeat:1, immediateRender:false }, 12.8);
+        window.__timelines["s28"] = tl;
+      </script>
+    </template>
+  </body>
+</html>

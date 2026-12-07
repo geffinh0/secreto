@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-SemiBold.ttf'); font-weight: 600; } @font-face { font-family: 'Fraunces'; src: url('assets/Fraunces72ptSoft-Bold.ttf'); font-weight: 700; } @font-face { font-family: 'Source Sans 3'; src: url('assets/SourceSans3VF-Upright.ttf'); font-weight: 200 900; }
+        #root { position:absolute; inset:0; background:var(--paper); overflow:hidden; }
+        #s29-glow { left:0; top:0; width:1080px; height:1920px; background:radial-gradient(ellipse 620px 760px at 540px 900px, var(--sage) 0%, rgba(227,232,214,0) 100%); }
+        #s29-card { position:absolute; left:70px; top:290px; width:940px; height:1230px; box-sizing:border-box; background:var(--paper2); border:3px solid var(--rule); border-radius:44px; box-shadow:0 40px 70px -34px rgba(31,58,46,.45); }
+        #s29-kick { top:350px; }
+        #s29-orn { left:0; top:0; }
+        .s29-t { position:absolute; left:130px; width:820px; font-family:"Fraunces",serif; font-weight:600; font-size:56px; line-height:1.18; color:var(--forest); text-align:center; }
+        #s29-t1 { top:745px; } #s29-t2 { top:1255px; }
+        #s29-d1 { position:absolute; left:130px; top:450px; width:820px; height:300px; }
+        #s29-d2 { position:absolute; left:65px; top:1010px; width:820px; height:230px; }
+        .s29-tag { box-sizing:border-box;  position:absolute; font-family:"Source Sans 3",sans-serif; font-weight:700; font-size:40px; color:var(--forest); background:var(--paper2); border:3px solid var(--gold); padding:8px 24px; border-radius:14px; white-space:nowrap; left:340px; width:400px; text-align:center; }
+      </style>
+      <div id="root" data-composition-id="s29" data-width="1080" data-height="1920">
+        <div id="s29-glow" class="abs" data-layout-allow-occlusion></div>
+        <div id="s29-card"></div>
+        <div id="s29-kick" class="center kicker">Transparência</div>
+        <svg id="s29-orn" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#9A7B2F" stroke-width="3" stroke-linecap="round">
+          <path id="s29-o1" d="M200 428 H440 M640 428 H880 M470 432 C 505 400, 575 400, 610 432"/>
+          <path id="s29-o2" d="M150 985 H930" stroke="#CFC3A8"/>
+        </svg>
+        <svg id="s29-d1" viewBox="0 0 820 300" fill="none">
+          <circle id="s29-n1" cx="130" cy="110" r="78" fill="#1F3A2E"/>
+          <path d="M96 112 C 96 88, 118 76, 130 94 C 142 76, 164 88, 164 112 C 164 134, 142 146, 130 158 C 118 146, 96 134, 96 112 Z" fill="#D2B568"/>
+          <circle id="s29-n2" cx="690" cy="110" r="78" fill="#FBF6EA" stroke="#9A7B2F" stroke-width="5"/>
+          <circle cx="690" cy="110" r="38" fill="none" stroke="#2D5242" stroke-width="6"/>
+          <circle cx="690" cy="110" r="14" fill="#A8461F"/>
+          <path id="s29-line" d="M222 110 H598" stroke="#9A7B2F" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 22"/>
+          <text x="130" y="250" text-anchor="middle" style="font-family:'Source Sans 3',sans-serif" font-weight="700" font-size="40" fill="#1F3A2E">Átila Client</text>
+          <text x="690" y="250" text-anchor="middle" style="font-family:'Source Sans 3',sans-serif" font-weight="700" font-size="40" fill="#1F3A2E">SuperLive</text>
+        </svg>
+        <div id="s29-tag" class="s29-tag" style="top:470px;">caminho não oficial</div>
+        <div id="s29-t1" class="s29-t">O sistema conversa com o SuperLive por um caminho não oficial.</div>
+        <svg id="s29-d2" viewBox="0 0 820 230" fill="none">
+          <circle cx="410" cy="115" r="96" fill="#E3E8D6"/>
+          <g id="s29-wr" stroke="#1F3A2E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M470 56 A40 40 0 0 0 424 108 L352 180 A18 18 0 0 0 378 206 L450 134 A40 40 0 0 0 502 90 L472 118 L446 112 L440 86 Z" fill="#FBF6EA"/>
+          </g>
+          <path id="s29-ck" d="M560 70 L588 98 L636 44" stroke="#2F6B3F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+        </svg>
+        <div id="s29-t2" class="s29-t">Se o SuperLive mudar, eu ajusto, dentro do suporte combinado.</div>
+      </div>
+      <script>
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#s29-glow", { opacity: 0 }, { opacity: 1, duration: 1.2 }, 0);
+        tl.fromTo("#s29-card", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 1.0, ease: "power3.out" }, 0.3);
+        HF.rise(tl, "#s29-kick", 0.6, { y: 20, d: 0.8 });
+        HF.draw(tl, "#s29-o1", 0.8, 1.4);
+        tl.fromTo("#s29-n1", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.7, ease: "back.out(1.4)" }, 1.5);
+        tl.fromTo("#s29-n2", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.7, ease: "back.out(1.4)" }, 2.5);
+        tl.fromTo("#s29-d1 text, #s29-d1 path:not(#s29-line)", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 1.6);
+        tl.fromTo("#s29-line", { strokeDashoffset: 400, opacity: 0 }, { strokeDashoffset: 0, opacity: 1, duration: 1.6, ease: "sine.inOut" }, 3.0);
+        HF.pop(tl, "#s29-tag", 3.7, { d: 0.7, y: 20 });
+        HF.rise(tl, "#s29-t1", 1.6, { y: 24, d: 0.9 });
+        tl.fromTo("#s29-o2", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 4.4);
+        tl.fromTo("#s29-d2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.9, ease: "power2.out" }, 4.8);
+        tl.fromTo("#s29-wr", { rotation: -25, svgOrigin: "410 115" }, { rotation: 0, svgOrigin: "410 115", duration: 1.3, ease: "power2.out" }, 6.2);
+        tl.fromTo("#s29-ck", { opacity: 0, strokeDasharray: 200, strokeDashoffset: 200 }, { opacity: 1, strokeDashoffset: 0, duration: 0.7, ease: "power2.out" }, 7.0);
+        HF.rise(tl, "#s29-t2", 5.0, { y: 24, d: 0.9 });
+        window.__timelines["s29"] = tl;
+      </script>
+    </template>
+  </body>
+</html>
